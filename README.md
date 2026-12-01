@@ -1,6 +1,6 @@
 # Prueba técnica Dinahosting
 
-Solución completa de los tres ejercicios del PDF:
+Solución completa de los tres ejercicios de la prueba técnica ([Prueba Tca_PHP.pdf](Prueba%20Tca_PHP.pdf) · [versión en Markdown](PRUEBA_TECNICA.md)):
 
 - `PHP/`: CLI en PHP con clases, herencia, interfaces y separación por responsabilidades.
 - `JAVASCRIPT/`: formulario en Vanilla JS que calcula Fibonacci en la misma vista.
