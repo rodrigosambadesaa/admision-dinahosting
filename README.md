@@ -31,6 +31,17 @@ En ambas implementaciones, los valores sintéticos aceptan hasta **256 dígitos*
 
 Las implementaciones de Fibonacci en PHP y JavaScript superaron **1.010 casos cada una (2.020/2.020, sin fallos)**, además de las comprobaciones del mes y del año actuales. Consulta el [informe de resultados y los registros individuales completos](docs/resultados-pruebas/README.md), con la revisión evaluada, el método y el alcance de las pruebas.
 
+Para repetir la misma batería de casos contra el código actual (Python 3, PHP CLI y Node.js, sin dependencias externas):
+
+```bash
+python3 tests/replay_fibonacci.py
+python3 tests/replay_fibonacci.py --engine php
+python3 tests/replay_fibonacci.py --engine javascript
+python3 tests/replay_fibonacci.py --output resultados-regresion.json
+```
+
+El workflow **Functional tests and web smoke** ejecuta también esta regresión en su matriz PHP y Node.js. El oráculo recalcula de forma independiente los resultados esperados. La ejecución devuelve un código distinto de cero si hay discrepancias o no puede completarse. Los informes históricos no se sobrescriben.
+
 ## Seguridad
 
 Se han aplicado medidas de hardening inspiradas en OWASP Top 10 en las superficies entregadas:

@@ -44,6 +44,8 @@ jobs:
         run: find PHP tests -type f -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Functional PHP tests
         run: php tests/php_test.php
+      - name: Replay 1010 historical PHP cases
+        run: python3 tests/replay_fibonacci.py --engine php
 
   javascript:
     name: Node ${{ matrix.node }}
@@ -64,6 +66,8 @@ jobs:
         run: node --check JAVASCRIPT/fibonacci.js
       - name: Functional JavaScript tests
         run: node --test tests/javascript.test.cjs
+      - name: Replay 1010 historical JavaScript cases
+        run: python3 tests/replay_fibonacci.py --engine javascript
 
   static:
     name: HTML and Nginx smoke test

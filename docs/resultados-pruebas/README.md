@@ -42,6 +42,30 @@ Las comprobaciones de PHP se realizaron dentro de las invocaciones CLI con entra
 
 Se conservan los dos TXT originales sin modificaciones. Al preparar la publicación se contrastaron los identificadores, las categorías, ambas fechas y el resultado esperado de cada caso entre los dos registros: **1.010/1.010 coincidencias**.
 
+## Cómo repetir las pruebas
+
+Desde la raíz del repositorio, con Python 3, PHP CLI (versión con soporte y parches de seguridad) y Node.js:
+
+```bash
+python3 tests/replay_fibonacci.py
+```
+
+Se puede ejecutar cada implementación por separado o generar un nuevo informe JSON detallado:
+
+```bash
+python3 tests/replay_fibonacci.py --engine php
+python3 tests/replay_fibonacci.py --engine javascript
+python3 tests/replay_fibonacci.py --output resultados-regresion.json
+```
+
+- [Controlador de regresión y oráculo Python](../../tests/replay_fibonacci.py): recupera los 1.010 intervalos originales del listado histórico, comprueba los identificadores, las categorías y los valores recogidos, y calcula de nuevo los valores esperados con enteros Python y fechas UTC, sin usar el estado «OK» histórico como veredicto.
+- [Adaptador Node.js](../../tests/fibonacci_replay_node.cjs): ejecuta el código productivo de JavaScript, incluida la validación del formulario, los proveedores de intervalos y el resolvedor Fibonacci, sin simular el algoritmo ni probar el DOM.
+- PHP: una invocación real del CLI por caso. Se comprueban el código de salida, la salida JSON, los límites normalizados, la zona horaria, el orden y la multiplicidad. Los 1.000 casos válidos comprueban además mes y año vigentes; las 10 entradas inválidas deben generar un error de validación.
+- JavaScript: los mismos 1.010 casos y dos verificaciones adicionales del mes y el año vigentes.
+- [Pruebas del oráculo](../../tests/test_replay_fibonacci.py): verifican el inventario, el epoch Unix, los extremos inclusivos, la normalización, las fechas inválidas y el cambio de mes.
+
+La matriz de GitHub Actions ejecuta estas pruebas para PHP y Node.js, además de las pruebas unitarias originales. El controlador reconstruye una batería reproducible a partir de las evidencias originales; no es una copia literal del script utilizado en las ejecuciones históricas. Los resultados nuevos se comparan íntegramente con el oráculo, sin sobrescribir los TXT. El parámetro opcional `--output` crea un archivo nuevo con los resultados esperados y reales de cada caso. Código de salida: `0` si toda la batería seleccionada supera las pruebas, `1` si hay discrepancias y `2` si no puede completarse (por ejemplo, por falta de un intérprete).
+
 ## Casos representativos
 
 | Inicio UTC | Fin UTC | Fibonacci esperados |
