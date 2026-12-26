@@ -1,0 +1,1021 @@
+DINAHOSTING — LISTADO INDIVIDUAL DE PRUEBAS JAVASCRIPT
+Repositorio: rodrigosambadesaa/admision-dinahosting
+Commit: a89762b3555077ec555af813903ecd587519dde0
+Fecha de la prueba original: 2026-11-30. Todos los intervalos son UTC.
+Listado reconstruido de forma determinista a partir de los casos ejecutados y del resumen de ejecución (999 + 11, sin discrepancias). Los resultados de referencia se han recalculado con Python, no son una captura individual de stdout. No acredita ejecución de PHP.
+
+0001 | Mes completo | 1970-01-01 00:00:00 -> 1970-01-31 23:59:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309] | JS: OK según resumen de ejecución
+0002 | Mes invertido | 1970-01-31 23:59:59 -> 1970-01-01 00:00:00 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309] | JS: OK según resumen de ejecución
+0003 | Mes completo | 1970-02-01 00:00:00 -> 1970-02-28 23:59:59 | Esperado: [3524578] | JS: OK según resumen de ejecución
+0004 | Mes invertido | 1970-02-28 23:59:59 -> 1970-02-01 00:00:00 | Esperado: [3524578] | JS: OK según resumen de ejecución
+0005 | Mes completo | 1970-03-01 00:00:00 -> 1970-03-31 23:59:59 | Esperado: [5702887] | JS: OK según resumen de ejecución
+0006 | Mes invertido | 1970-03-31 23:59:59 -> 1970-03-01 00:00:00 | Esperado: [5702887] | JS: OK según resumen de ejecución
+0007 | Mes completo | 1970-04-01 00:00:00 -> 1970-04-30 23:59:59 | Esperado: [9227465] | JS: OK según resumen de ejecución
+0008 | Mes invertido | 1970-04-30 23:59:59 -> 1970-04-01 00:00:00 | Esperado: [9227465] | JS: OK según resumen de ejecución
+0009 | Mes completo | 1970-05-01 00:00:00 -> 1970-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0010 | Mes invertido | 1970-05-31 23:59:59 -> 1970-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0011 | Mes completo | 1970-06-01 00:00:00 -> 1970-06-30 23:59:59 | Esperado: [14930352] | JS: OK según resumen de ejecución
+0012 | Mes invertido | 1970-06-30 23:59:59 -> 1970-06-01 00:00:00 | Esperado: [14930352] | JS: OK según resumen de ejecución
+0013 | Mes completo | 1970-07-01 00:00:00 -> 1970-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0014 | Mes invertido | 1970-07-31 23:59:59 -> 1970-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0015 | Mes completo | 1970-08-01 00:00:00 -> 1970-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0016 | Mes invertido | 1970-08-31 23:59:59 -> 1970-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0017 | Mes completo | 1970-09-01 00:00:00 -> 1970-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0018 | Mes invertido | 1970-09-30 23:59:59 -> 1970-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0019 | Mes completo | 1970-10-01 00:00:00 -> 1970-10-31 23:59:59 | Esperado: [24157817] | JS: OK según resumen de ejecución
+0020 | Mes invertido | 1970-10-31 23:59:59 -> 1970-10-01 00:00:00 | Esperado: [24157817] | JS: OK según resumen de ejecución
+0021 | Mes completo | 1970-11-01 00:00:00 -> 1970-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0022 | Mes invertido | 1970-11-30 23:59:59 -> 1970-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0023 | Mes completo | 1970-12-01 00:00:00 -> 1970-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0024 | Mes invertido | 1970-12-31 23:59:59 -> 1970-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0025 | Mes completo | 1971-01-01 00:00:00 -> 1971-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0026 | Mes invertido | 1971-01-31 23:59:59 -> 1971-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0027 | Mes completo | 1971-02-01 00:00:00 -> 1971-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0028 | Mes invertido | 1971-02-28 23:59:59 -> 1971-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0029 | Mes completo | 1971-03-01 00:00:00 -> 1971-03-31 23:59:59 | Esperado: [39088169] | JS: OK según resumen de ejecución
+0030 | Mes invertido | 1971-03-31 23:59:59 -> 1971-03-01 00:00:00 | Esperado: [39088169] | JS: OK según resumen de ejecución
+0031 | Mes completo | 1971-04-01 00:00:00 -> 1971-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0032 | Mes invertido | 1971-04-30 23:59:59 -> 1971-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0033 | Mes completo | 1971-05-01 00:00:00 -> 1971-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0034 | Mes invertido | 1971-05-31 23:59:59 -> 1971-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0035 | Mes completo | 1971-06-01 00:00:00 -> 1971-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0036 | Mes invertido | 1971-06-30 23:59:59 -> 1971-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0037 | Mes completo | 1971-07-01 00:00:00 -> 1971-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0038 | Mes invertido | 1971-07-31 23:59:59 -> 1971-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0039 | Mes completo | 1971-08-01 00:00:00 -> 1971-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0040 | Mes invertido | 1971-08-31 23:59:59 -> 1971-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0041 | Mes completo | 1971-09-01 00:00:00 -> 1971-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0042 | Mes invertido | 1971-09-30 23:59:59 -> 1971-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0043 | Mes completo | 1971-10-01 00:00:00 -> 1971-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0044 | Mes invertido | 1971-10-31 23:59:59 -> 1971-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0045 | Mes completo | 1971-11-01 00:00:00 -> 1971-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0046 | Mes invertido | 1971-11-30 23:59:59 -> 1971-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0047 | Mes completo | 1971-12-01 00:00:00 -> 1971-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0048 | Mes invertido | 1971-12-31 23:59:59 -> 1971-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0049 | Mes completo | 2000-01-01 00:00:00 -> 2000-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0050 | Mes invertido | 2000-01-31 23:59:59 -> 2000-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0051 | Mes completo | 2000-02-01 00:00:00 -> 2000-02-29 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0052 | Mes invertido | 2000-02-29 23:59:59 -> 2000-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0053 | Mes completo | 2000-03-01 00:00:00 -> 2000-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0054 | Mes invertido | 2000-03-31 23:59:59 -> 2000-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0055 | Mes completo | 2000-04-01 00:00:00 -> 2000-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0056 | Mes invertido | 2000-04-30 23:59:59 -> 2000-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0057 | Mes completo | 2000-05-01 00:00:00 -> 2000-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0058 | Mes invertido | 2000-05-31 23:59:59 -> 2000-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0059 | Mes completo | 2000-06-01 00:00:00 -> 2000-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0060 | Mes invertido | 2000-06-30 23:59:59 -> 2000-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0061 | Mes completo | 2000-07-01 00:00:00 -> 2000-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0062 | Mes invertido | 2000-07-31 23:59:59 -> 2000-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0063 | Mes completo | 2000-08-01 00:00:00 -> 2000-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0064 | Mes invertido | 2000-08-31 23:59:59 -> 2000-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0065 | Mes completo | 2000-09-01 00:00:00 -> 2000-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0066 | Mes invertido | 2000-09-30 23:59:59 -> 2000-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0067 | Mes completo | 2000-10-01 00:00:00 -> 2000-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0068 | Mes invertido | 2000-10-31 23:59:59 -> 2000-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0069 | Mes completo | 2000-11-01 00:00:00 -> 2000-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0070 | Mes invertido | 2000-11-30 23:59:59 -> 2000-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0071 | Mes completo | 2000-12-01 00:00:00 -> 2000-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0072 | Mes invertido | 2000-12-31 23:59:59 -> 2000-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0073 | Mes completo | 2024-01-01 00:00:00 -> 2024-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0074 | Mes invertido | 2024-01-31 23:59:59 -> 2024-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0075 | Mes completo | 2024-02-01 00:00:00 -> 2024-02-29 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0076 | Mes invertido | 2024-02-29 23:59:59 -> 2024-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0077 | Mes completo | 2024-03-01 00:00:00 -> 2024-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0078 | Mes invertido | 2024-03-31 23:59:59 -> 2024-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0079 | Mes completo | 2024-04-01 00:00:00 -> 2024-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0080 | Mes invertido | 2024-04-30 23:59:59 -> 2024-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0081 | Mes completo | 2024-05-01 00:00:00 -> 2024-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0082 | Mes invertido | 2024-05-31 23:59:59 -> 2024-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0083 | Mes completo | 2024-06-01 00:00:00 -> 2024-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0084 | Mes invertido | 2024-06-30 23:59:59 -> 2024-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0085 | Mes completo | 2024-07-01 00:00:00 -> 2024-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0086 | Mes invertido | 2024-07-31 23:59:59 -> 2024-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0087 | Mes completo | 2024-08-01 00:00:00 -> 2024-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0088 | Mes invertido | 2024-08-31 23:59:59 -> 2024-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0089 | Mes completo | 2024-09-01 00:00:00 -> 2024-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0090 | Mes invertido | 2024-09-30 23:59:59 -> 2024-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0091 | Mes completo | 2024-10-01 00:00:00 -> 2024-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0092 | Mes invertido | 2024-10-31 23:59:59 -> 2024-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0093 | Mes completo | 2024-11-01 00:00:00 -> 2024-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0094 | Mes invertido | 2024-11-30 23:59:59 -> 2024-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0095 | Mes completo | 2024-12-01 00:00:00 -> 2024-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0096 | Mes invertido | 2024-12-31 23:59:59 -> 2024-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0097 | Mes completo | 2025-01-01 00:00:00 -> 2025-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0098 | Mes invertido | 2025-01-31 23:59:59 -> 2025-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0099 | Mes completo | 2025-02-01 00:00:00 -> 2025-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0100 | Mes invertido | 2025-02-28 23:59:59 -> 2025-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0101 | Mes completo | 2025-03-01 00:00:00 -> 2025-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0102 | Mes invertido | 2025-03-31 23:59:59 -> 2025-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0103 | Mes completo | 2025-04-01 00:00:00 -> 2025-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0104 | Mes invertido | 2025-04-30 23:59:59 -> 2025-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0105 | Mes completo | 2025-05-01 00:00:00 -> 2025-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0106 | Mes invertido | 2025-05-31 23:59:59 -> 2025-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0107 | Mes completo | 2025-06-01 00:00:00 -> 2025-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0108 | Mes invertido | 2025-06-30 23:59:59 -> 2025-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0109 | Mes completo | 2025-07-01 00:00:00 -> 2025-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0110 | Mes invertido | 2025-07-31 23:59:59 -> 2025-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0111 | Mes completo | 2025-08-01 00:00:00 -> 2025-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0112 | Mes invertido | 2025-08-31 23:59:59 -> 2025-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0113 | Mes completo | 2025-09-01 00:00:00 -> 2025-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0114 | Mes invertido | 2025-09-30 23:59:59 -> 2025-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0115 | Mes completo | 2025-10-01 00:00:00 -> 2025-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0116 | Mes invertido | 2025-10-31 23:59:59 -> 2025-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0117 | Mes completo | 2025-11-01 00:00:00 -> 2025-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0118 | Mes invertido | 2025-11-30 23:59:59 -> 2025-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0119 | Mes completo | 2025-12-01 00:00:00 -> 2025-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0120 | Mes invertido | 2025-12-31 23:59:59 -> 2025-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0121 | Mes completo | 2026-01-01 00:00:00 -> 2026-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0122 | Mes invertido | 2026-01-31 23:59:59 -> 2026-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0123 | Mes completo | 2026-02-01 00:00:00 -> 2026-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0124 | Mes invertido | 2026-02-28 23:59:59 -> 2026-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0125 | Mes completo | 2026-03-01 00:00:00 -> 2026-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0126 | Mes invertido | 2026-03-31 23:59:59 -> 2026-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0127 | Mes completo | 2026-04-01 00:00:00 -> 2026-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0128 | Mes invertido | 2026-04-30 23:59:59 -> 2026-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0129 | Mes completo | 2026-05-01 00:00:00 -> 2026-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0130 | Mes invertido | 2026-05-31 23:59:59 -> 2026-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0131 | Mes completo | 2026-06-01 00:00:00 -> 2026-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0132 | Mes invertido | 2026-06-30 23:59:59 -> 2026-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0133 | Mes completo | 2026-07-01 00:00:00 -> 2026-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0134 | Mes invertido | 2026-07-31 23:59:59 -> 2026-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0135 | Mes completo | 2026-08-01 00:00:00 -> 2026-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0136 | Mes invertido | 2026-08-31 23:59:59 -> 2026-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0137 | Mes completo | 2026-09-01 00:00:00 -> 2026-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0138 | Mes invertido | 2026-09-30 23:59:59 -> 2026-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0139 | Mes completo | 2026-10-01 00:00:00 -> 2026-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0140 | Mes invertido | 2026-10-31 23:59:59 -> 2026-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0141 | Mes completo | 2026-11-01 00:00:00 -> 2026-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0142 | Mes invertido | 2026-11-30 23:59:59 -> 2026-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0143 | Mes completo | 2026-12-01 00:00:00 -> 2026-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0144 | Mes invertido | 2026-12-31 23:59:59 -> 2026-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0145 | Mes completo | 2027-01-01 00:00:00 -> 2027-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0146 | Mes invertido | 2027-01-31 23:59:59 -> 2027-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0147 | Mes completo | 2027-02-01 00:00:00 -> 2027-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0148 | Mes invertido | 2027-02-28 23:59:59 -> 2027-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0149 | Mes completo | 2027-03-01 00:00:00 -> 2027-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0150 | Mes invertido | 2027-03-31 23:59:59 -> 2027-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0151 | Mes completo | 2027-04-01 00:00:00 -> 2027-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0152 | Mes invertido | 2027-04-30 23:59:59 -> 2027-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0153 | Mes completo | 2027-05-01 00:00:00 -> 2027-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0154 | Mes invertido | 2027-05-31 23:59:59 -> 2027-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0155 | Mes completo | 2027-06-01 00:00:00 -> 2027-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0156 | Mes invertido | 2027-06-30 23:59:59 -> 2027-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0157 | Mes completo | 2027-07-01 00:00:00 -> 2027-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0158 | Mes invertido | 2027-07-31 23:59:59 -> 2027-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0159 | Mes completo | 2027-08-01 00:00:00 -> 2027-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0160 | Mes invertido | 2027-08-31 23:59:59 -> 2027-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0161 | Mes completo | 2027-09-01 00:00:00 -> 2027-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0162 | Mes invertido | 2027-09-30 23:59:59 -> 2027-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0163 | Mes completo | 2027-10-01 00:00:00 -> 2027-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0164 | Mes invertido | 2027-10-31 23:59:59 -> 2027-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0165 | Mes completo | 2027-11-01 00:00:00 -> 2027-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0166 | Mes invertido | 2027-11-30 23:59:59 -> 2027-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0167 | Mes completo | 2027-12-01 00:00:00 -> 2027-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0168 | Mes invertido | 2027-12-31 23:59:59 -> 2027-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0169 | Mes completo | 2038-01-01 00:00:00 -> 2038-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0170 | Mes invertido | 2038-01-31 23:59:59 -> 2038-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0171 | Mes completo | 2038-02-01 00:00:00 -> 2038-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0172 | Mes invertido | 2038-02-28 23:59:59 -> 2038-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0173 | Mes completo | 2038-03-01 00:00:00 -> 2038-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0174 | Mes invertido | 2038-03-31 23:59:59 -> 2038-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0175 | Mes completo | 2038-04-01 00:00:00 -> 2038-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0176 | Mes invertido | 2038-04-30 23:59:59 -> 2038-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0177 | Mes completo | 2038-05-01 00:00:00 -> 2038-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0178 | Mes invertido | 2038-05-31 23:59:59 -> 2038-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0179 | Mes completo | 2038-06-01 00:00:00 -> 2038-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0180 | Mes invertido | 2038-06-30 23:59:59 -> 2038-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0181 | Mes completo | 2038-07-01 00:00:00 -> 2038-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0182 | Mes invertido | 2038-07-31 23:59:59 -> 2038-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0183 | Mes completo | 2038-08-01 00:00:00 -> 2038-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0184 | Mes invertido | 2038-08-31 23:59:59 -> 2038-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0185 | Mes completo | 2038-09-01 00:00:00 -> 2038-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0186 | Mes invertido | 2038-09-30 23:59:59 -> 2038-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0187 | Mes completo | 2038-10-01 00:00:00 -> 2038-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0188 | Mes invertido | 2038-10-31 23:59:59 -> 2038-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0189 | Mes completo | 2038-11-01 00:00:00 -> 2038-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0190 | Mes invertido | 2038-11-30 23:59:59 -> 2038-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0191 | Mes completo | 2038-12-01 00:00:00 -> 2038-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0192 | Mes invertido | 2038-12-31 23:59:59 -> 2038-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0193 | Mes completo | 2099-01-01 00:00:00 -> 2099-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0194 | Mes invertido | 2099-01-31 23:59:59 -> 2099-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0195 | Mes completo | 2099-02-01 00:00:00 -> 2099-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0196 | Mes invertido | 2099-02-28 23:59:59 -> 2099-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0197 | Mes completo | 2099-03-01 00:00:00 -> 2099-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0198 | Mes invertido | 2099-03-31 23:59:59 -> 2099-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0199 | Mes completo | 2099-04-01 00:00:00 -> 2099-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0200 | Mes invertido | 2099-04-30 23:59:59 -> 2099-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0201 | Mes completo | 2099-05-01 00:00:00 -> 2099-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0202 | Mes invertido | 2099-05-31 23:59:59 -> 2099-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0203 | Mes completo | 2099-06-01 00:00:00 -> 2099-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0204 | Mes invertido | 2099-06-30 23:59:59 -> 2099-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0205 | Mes completo | 2099-07-01 00:00:00 -> 2099-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0206 | Mes invertido | 2099-07-31 23:59:59 -> 2099-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0207 | Mes completo | 2099-08-01 00:00:00 -> 2099-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0208 | Mes invertido | 2099-08-31 23:59:59 -> 2099-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0209 | Mes completo | 2099-09-01 00:00:00 -> 2099-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0210 | Mes invertido | 2099-09-30 23:59:59 -> 2099-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0211 | Mes completo | 2099-10-01 00:00:00 -> 2099-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0212 | Mes invertido | 2099-10-31 23:59:59 -> 2099-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0213 | Mes completo | 2099-11-01 00:00:00 -> 2099-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0214 | Mes invertido | 2099-11-30 23:59:59 -> 2099-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0215 | Mes completo | 2099-12-01 00:00:00 -> 2099-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0216 | Mes invertido | 2099-12-31 23:59:59 -> 2099-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0217 | Mes completo | 2100-01-01 00:00:00 -> 2100-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0218 | Mes invertido | 2100-01-31 23:59:59 -> 2100-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0219 | Mes completo | 2100-02-01 00:00:00 -> 2100-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0220 | Mes invertido | 2100-02-28 23:59:59 -> 2100-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0221 | Mes completo | 2100-03-01 00:00:00 -> 2100-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0222 | Mes invertido | 2100-03-31 23:59:59 -> 2100-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0223 | Mes completo | 2100-04-01 00:00:00 -> 2100-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0224 | Mes invertido | 2100-04-30 23:59:59 -> 2100-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0225 | Mes completo | 2100-05-01 00:00:00 -> 2100-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0226 | Mes invertido | 2100-05-31 23:59:59 -> 2100-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0227 | Mes completo | 2100-06-01 00:00:00 -> 2100-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0228 | Mes invertido | 2100-06-30 23:59:59 -> 2100-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0229 | Mes completo | 2100-07-01 00:00:00 -> 2100-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0230 | Mes invertido | 2100-07-31 23:59:59 -> 2100-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0231 | Mes completo | 2100-08-01 00:00:00 -> 2100-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0232 | Mes invertido | 2100-08-31 23:59:59 -> 2100-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0233 | Mes completo | 2100-09-01 00:00:00 -> 2100-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0234 | Mes invertido | 2100-09-30 23:59:59 -> 2100-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0235 | Mes completo | 2100-10-01 00:00:00 -> 2100-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0236 | Mes invertido | 2100-10-31 23:59:59 -> 2100-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0237 | Mes completo | 2100-11-01 00:00:00 -> 2100-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0238 | Mes invertido | 2100-11-30 23:59:59 -> 2100-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0239 | Mes completo | 2100-12-01 00:00:00 -> 2100-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0240 | Mes invertido | 2100-12-31 23:59:59 -> 2100-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0241 | Mes completo | 9999-01-01 00:00:00 -> 9999-01-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0242 | Mes invertido | 9999-01-31 23:59:59 -> 9999-01-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0243 | Mes completo | 9999-02-01 00:00:00 -> 9999-02-28 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0244 | Mes invertido | 9999-02-28 23:59:59 -> 9999-02-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0245 | Mes completo | 9999-03-01 00:00:00 -> 9999-03-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0246 | Mes invertido | 9999-03-31 23:59:59 -> 9999-03-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0247 | Mes completo | 9999-04-01 00:00:00 -> 9999-04-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0248 | Mes invertido | 9999-04-30 23:59:59 -> 9999-04-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0249 | Mes completo | 9999-05-01 00:00:00 -> 9999-05-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0250 | Mes invertido | 9999-05-31 23:59:59 -> 9999-05-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0251 | Mes completo | 9999-06-01 00:00:00 -> 9999-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0252 | Mes invertido | 9999-06-30 23:59:59 -> 9999-06-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0253 | Mes completo | 9999-07-01 00:00:00 -> 9999-07-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0254 | Mes invertido | 9999-07-31 23:59:59 -> 9999-07-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0255 | Mes completo | 9999-08-01 00:00:00 -> 9999-08-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0256 | Mes invertido | 9999-08-31 23:59:59 -> 9999-08-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0257 | Mes completo | 9999-09-01 00:00:00 -> 9999-09-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0258 | Mes invertido | 9999-09-30 23:59:59 -> 9999-09-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0259 | Mes completo | 9999-10-01 00:00:00 -> 9999-10-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0260 | Mes invertido | 9999-10-31 23:59:59 -> 9999-10-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0261 | Mes completo | 9999-11-01 00:00:00 -> 9999-11-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0262 | Mes invertido | 9999-11-30 23:59:59 -> 9999-11-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0263 | Mes completo | 9999-12-01 00:00:00 -> 9999-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0264 | Mes invertido | 9999-12-31 23:59:59 -> 9999-12-01 00:00:00 | Esperado: [] | JS: OK según resumen de ejecución
+0265 | Especial | 2026-01-01 00:00:00 -> 2026-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0266 | Especial | 2026-06-01 00:00:00 -> 2026-06-30 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0267 | Especial | 2024-02-29 00:00:00 -> 2024-02-29 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0268 | Especial | 2023-01-01 00:00:00 -> 2026-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0269 | Especial | 1969-12-31 23:59:59 -> 1970-01-01 00:00:02 | Esperado: [0, 1, 1, 2] | JS: OK según resumen de ejecución
+0270 | Especial | 1970-01-01 00:00:01 -> 1970-01-01 00:00:01 | Esperado: [1, 1] | JS: OK según resumen de ejecución
+0271 | Especial | 1900-01-01 00:00:00 -> 1969-12-31 23:59:59 | Esperado: [] | JS: OK según resumen de ejecución
+0272 | Especial | 2038-01-19 03:14:07 -> 2038-01-19 03:14:09 | Esperado: [] | JS: OK según resumen de ejecución
+0273 | Especial | 1970-01-01 00:00:00 -> 9999-12-31 23:59:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073, 4807526976, 7778742049, 12586269025, 20365011074, 32951280099, 53316291173, 86267571272, 139583862445, 225851433717] | JS: OK según resumen de ejecución
+0274 | Límite exacto | 1970-01-01 00:00:02 -> 1970-01-01 00:00:02 | Esperado: [2] | JS: OK según resumen de ejecución
+0275 | Límite exacto | 1970-01-01 00:00:01 -> 1970-01-01 00:00:01 | Esperado: [1, 1] | JS: OK según resumen de ejecución
+0276 | Límite exacto | 1970-01-01 00:00:03 -> 1970-01-01 00:00:03 | Esperado: [3] | JS: OK según resumen de ejecución
+0277 | Límite exacto | 1970-01-01 00:00:01 -> 1970-01-01 00:00:03 | Esperado: [1, 1, 2, 3] | JS: OK según resumen de ejecución
+0278 | Límite exacto | 1970-01-01 00:00:03 -> 1970-01-01 00:00:03 | Esperado: [3] | JS: OK según resumen de ejecución
+0279 | Límite exacto | 1970-01-01 00:00:02 -> 1970-01-01 00:00:02 | Esperado: [2] | JS: OK según resumen de ejecución
+0280 | Límite exacto | 1970-01-01 00:00:04 -> 1970-01-01 00:00:04 | Esperado: [] | JS: OK según resumen de ejecución
+0281 | Límite exacto | 1970-01-01 00:00:02 -> 1970-01-01 00:00:04 | Esperado: [2, 3] | JS: OK según resumen de ejecución
+0282 | Límite exacto | 1970-01-01 00:00:05 -> 1970-01-01 00:00:05 | Esperado: [5] | JS: OK según resumen de ejecución
+0283 | Límite exacto | 1970-01-01 00:00:04 -> 1970-01-01 00:00:04 | Esperado: [] | JS: OK según resumen de ejecución
+0284 | Límite exacto | 1970-01-01 00:00:06 -> 1970-01-01 00:00:06 | Esperado: [] | JS: OK según resumen de ejecución
+0285 | Límite exacto | 1970-01-01 00:00:04 -> 1970-01-01 00:00:06 | Esperado: [5] | JS: OK según resumen de ejecución
+0286 | Límite exacto | 1970-01-01 00:00:08 -> 1970-01-01 00:00:08 | Esperado: [8] | JS: OK según resumen de ejecución
+0287 | Límite exacto | 1970-01-01 00:00:07 -> 1970-01-01 00:00:07 | Esperado: [] | JS: OK según resumen de ejecución
+0288 | Límite exacto | 1970-01-01 00:00:09 -> 1970-01-01 00:00:09 | Esperado: [] | JS: OK según resumen de ejecución
+0289 | Límite exacto | 1970-01-01 00:00:07 -> 1970-01-01 00:00:09 | Esperado: [8] | JS: OK según resumen de ejecución
+0290 | Límite exacto | 1970-01-01 00:00:13 -> 1970-01-01 00:00:13 | Esperado: [13] | JS: OK según resumen de ejecución
+0291 | Límite exacto | 1970-01-01 00:00:12 -> 1970-01-01 00:00:12 | Esperado: [] | JS: OK según resumen de ejecución
+0292 | Límite exacto | 1970-01-01 00:00:14 -> 1970-01-01 00:00:14 | Esperado: [] | JS: OK según resumen de ejecución
+0293 | Límite exacto | 1970-01-01 00:00:12 -> 1970-01-01 00:00:14 | Esperado: [13] | JS: OK según resumen de ejecución
+0294 | Límite exacto | 1970-01-01 00:00:21 -> 1970-01-01 00:00:21 | Esperado: [21] | JS: OK según resumen de ejecución
+0295 | Límite exacto | 1970-01-01 00:00:20 -> 1970-01-01 00:00:20 | Esperado: [] | JS: OK según resumen de ejecución
+0296 | Límite exacto | 1970-01-01 00:00:22 -> 1970-01-01 00:00:22 | Esperado: [] | JS: OK según resumen de ejecución
+0297 | Límite exacto | 1970-01-01 00:00:20 -> 1970-01-01 00:00:22 | Esperado: [21] | JS: OK según resumen de ejecución
+0298 | Límite exacto | 1970-01-01 00:00:34 -> 1970-01-01 00:00:34 | Esperado: [34] | JS: OK según resumen de ejecución
+0299 | Límite exacto | 1970-01-01 00:00:33 -> 1970-01-01 00:00:33 | Esperado: [] | JS: OK según resumen de ejecución
+0300 | Límite exacto | 1970-01-01 00:00:35 -> 1970-01-01 00:00:35 | Esperado: [] | JS: OK según resumen de ejecución
+0301 | Límite exacto | 1970-01-01 00:00:33 -> 1970-01-01 00:00:35 | Esperado: [34] | JS: OK según resumen de ejecución
+0302 | Límite exacto | 1970-01-01 00:00:55 -> 1970-01-01 00:00:55 | Esperado: [55] | JS: OK según resumen de ejecución
+0303 | Límite exacto | 1970-01-01 00:00:54 -> 1970-01-01 00:00:54 | Esperado: [] | JS: OK según resumen de ejecución
+0304 | Límite exacto | 1970-01-01 00:00:56 -> 1970-01-01 00:00:56 | Esperado: [] | JS: OK según resumen de ejecución
+0305 | Límite exacto | 1970-01-01 00:00:54 -> 1970-01-01 00:00:56 | Esperado: [55] | JS: OK según resumen de ejecución
+0306 | Límite exacto | 1970-01-01 00:01:29 -> 1970-01-01 00:01:29 | Esperado: [89] | JS: OK según resumen de ejecución
+0307 | Límite exacto | 1970-01-01 00:01:28 -> 1970-01-01 00:01:28 | Esperado: [] | JS: OK según resumen de ejecución
+0308 | Límite exacto | 1970-01-01 00:01:30 -> 1970-01-01 00:01:30 | Esperado: [] | JS: OK según resumen de ejecución
+0309 | Límite exacto | 1970-01-01 00:01:28 -> 1970-01-01 00:01:30 | Esperado: [89] | JS: OK según resumen de ejecución
+0310 | Límite exacto | 1970-01-01 00:02:24 -> 1970-01-01 00:02:24 | Esperado: [144] | JS: OK según resumen de ejecución
+0311 | Límite exacto | 1970-01-01 00:02:23 -> 1970-01-01 00:02:23 | Esperado: [] | JS: OK según resumen de ejecución
+0312 | Límite exacto | 1970-01-01 00:02:25 -> 1970-01-01 00:02:25 | Esperado: [] | JS: OK según resumen de ejecución
+0313 | Límite exacto | 1970-01-01 00:02:23 -> 1970-01-01 00:02:25 | Esperado: [144] | JS: OK según resumen de ejecución
+0314 | Límite exacto | 1970-01-01 00:03:53 -> 1970-01-01 00:03:53 | Esperado: [233] | JS: OK según resumen de ejecución
+0315 | Límite exacto | 1970-01-01 00:03:52 -> 1970-01-01 00:03:52 | Esperado: [] | JS: OK según resumen de ejecución
+0316 | Límite exacto | 1970-01-01 00:03:54 -> 1970-01-01 00:03:54 | Esperado: [] | JS: OK según resumen de ejecución
+0317 | Límite exacto | 1970-01-01 00:03:52 -> 1970-01-01 00:03:54 | Esperado: [233] | JS: OK según resumen de ejecución
+0318 | Límite exacto | 1970-01-01 00:06:17 -> 1970-01-01 00:06:17 | Esperado: [377] | JS: OK según resumen de ejecución
+0319 | Límite exacto | 1970-01-01 00:06:16 -> 1970-01-01 00:06:16 | Esperado: [] | JS: OK según resumen de ejecución
+0320 | Límite exacto | 1970-01-01 00:06:18 -> 1970-01-01 00:06:18 | Esperado: [] | JS: OK según resumen de ejecución
+0321 | Límite exacto | 1970-01-01 00:06:16 -> 1970-01-01 00:06:18 | Esperado: [377] | JS: OK según resumen de ejecución
+0322 | Límite exacto | 1970-01-01 00:10:10 -> 1970-01-01 00:10:10 | Esperado: [610] | JS: OK según resumen de ejecución
+0323 | Límite exacto | 1970-01-01 00:10:09 -> 1970-01-01 00:10:09 | Esperado: [] | JS: OK según resumen de ejecución
+0324 | Límite exacto | 1970-01-01 00:10:11 -> 1970-01-01 00:10:11 | Esperado: [] | JS: OK según resumen de ejecución
+0325 | Límite exacto | 1970-01-01 00:10:09 -> 1970-01-01 00:10:11 | Esperado: [610] | JS: OK según resumen de ejecución
+0326 | Límite exacto | 1970-01-01 00:16:27 -> 1970-01-01 00:16:27 | Esperado: [987] | JS: OK según resumen de ejecución
+0327 | Límite exacto | 1970-01-01 00:16:26 -> 1970-01-01 00:16:26 | Esperado: [] | JS: OK según resumen de ejecución
+0328 | Límite exacto | 1970-01-01 00:16:28 -> 1970-01-01 00:16:28 | Esperado: [] | JS: OK según resumen de ejecución
+0329 | Límite exacto | 1970-01-01 00:16:26 -> 1970-01-01 00:16:28 | Esperado: [987] | JS: OK según resumen de ejecución
+0330 | Límite exacto | 1970-01-01 00:26:37 -> 1970-01-01 00:26:37 | Esperado: [1597] | JS: OK según resumen de ejecución
+0331 | Límite exacto | 1970-01-01 00:26:36 -> 1970-01-01 00:26:36 | Esperado: [] | JS: OK según resumen de ejecución
+0332 | Límite exacto | 1970-01-01 00:26:38 -> 1970-01-01 00:26:38 | Esperado: [] | JS: OK según resumen de ejecución
+0333 | Límite exacto | 1970-01-01 00:26:36 -> 1970-01-01 00:26:38 | Esperado: [1597] | JS: OK según resumen de ejecución
+0334 | Límite exacto | 1970-01-01 00:43:04 -> 1970-01-01 00:43:04 | Esperado: [2584] | JS: OK según resumen de ejecución
+0335 | Límite exacto | 1970-01-01 00:43:03 -> 1970-01-01 00:43:03 | Esperado: [] | JS: OK según resumen de ejecución
+0336 | Límite exacto | 1970-01-01 00:43:05 -> 1970-01-01 00:43:05 | Esperado: [] | JS: OK según resumen de ejecución
+0337 | Límite exacto | 1970-01-01 00:43:03 -> 1970-01-01 00:43:05 | Esperado: [2584] | JS: OK según resumen de ejecución
+0338 | Límite exacto | 1970-01-01 01:09:41 -> 1970-01-01 01:09:41 | Esperado: [4181] | JS: OK según resumen de ejecución
+0339 | Límite exacto | 1970-01-01 01:09:40 -> 1970-01-01 01:09:40 | Esperado: [] | JS: OK según resumen de ejecución
+0340 | Límite exacto | 1970-01-01 01:09:42 -> 1970-01-01 01:09:42 | Esperado: [] | JS: OK según resumen de ejecución
+0341 | Límite exacto | 1970-01-01 01:09:40 -> 1970-01-01 01:09:42 | Esperado: [4181] | JS: OK según resumen de ejecución
+0342 | Límite exacto | 1970-01-01 01:52:45 -> 1970-01-01 01:52:45 | Esperado: [6765] | JS: OK según resumen de ejecución
+0343 | Límite exacto | 1970-01-01 01:52:44 -> 1970-01-01 01:52:44 | Esperado: [] | JS: OK según resumen de ejecución
+0344 | Límite exacto | 1970-01-01 01:52:46 -> 1970-01-01 01:52:46 | Esperado: [] | JS: OK según resumen de ejecución
+0345 | Límite exacto | 1970-01-01 01:52:44 -> 1970-01-01 01:52:46 | Esperado: [6765] | JS: OK según resumen de ejecución
+0346 | Límite exacto | 1970-01-01 03:02:26 -> 1970-01-01 03:02:26 | Esperado: [10946] | JS: OK según resumen de ejecución
+0347 | Límite exacto | 1970-01-01 03:02:25 -> 1970-01-01 03:02:25 | Esperado: [] | JS: OK según resumen de ejecución
+0348 | Límite exacto | 1970-01-01 03:02:27 -> 1970-01-01 03:02:27 | Esperado: [] | JS: OK según resumen de ejecución
+0349 | Límite exacto | 1970-01-01 03:02:25 -> 1970-01-01 03:02:27 | Esperado: [10946] | JS: OK según resumen de ejecución
+0350 | Límite exacto | 1970-01-01 04:55:11 -> 1970-01-01 04:55:11 | Esperado: [17711] | JS: OK según resumen de ejecución
+0351 | Límite exacto | 1970-01-01 04:55:10 -> 1970-01-01 04:55:10 | Esperado: [] | JS: OK según resumen de ejecución
+0352 | Límite exacto | 1970-01-01 04:55:12 -> 1970-01-01 04:55:12 | Esperado: [] | JS: OK según resumen de ejecución
+0353 | Límite exacto | 1970-01-01 04:55:10 -> 1970-01-01 04:55:12 | Esperado: [17711] | JS: OK según resumen de ejecución
+0354 | Límite exacto | 1970-01-01 07:57:37 -> 1970-01-01 07:57:37 | Esperado: [28657] | JS: OK según resumen de ejecución
+0355 | Límite exacto | 1970-01-01 07:57:36 -> 1970-01-01 07:57:36 | Esperado: [] | JS: OK según resumen de ejecución
+0356 | Límite exacto | 1970-01-01 07:57:38 -> 1970-01-01 07:57:38 | Esperado: [] | JS: OK según resumen de ejecución
+0357 | Límite exacto | 1970-01-01 07:57:36 -> 1970-01-01 07:57:38 | Esperado: [28657] | JS: OK según resumen de ejecución
+0358 | Límite exacto | 1970-01-01 12:52:48 -> 1970-01-01 12:52:48 | Esperado: [46368] | JS: OK según resumen de ejecución
+0359 | Límite exacto | 1970-01-01 12:52:47 -> 1970-01-01 12:52:47 | Esperado: [] | JS: OK según resumen de ejecución
+0360 | Límite exacto | 1970-01-01 12:52:49 -> 1970-01-01 12:52:49 | Esperado: [] | JS: OK según resumen de ejecución
+0361 | Límite exacto | 1970-01-01 12:52:47 -> 1970-01-01 12:52:49 | Esperado: [46368] | JS: OK según resumen de ejecución
+0362 | Límite exacto | 1970-01-01 20:50:25 -> 1970-01-01 20:50:25 | Esperado: [75025] | JS: OK según resumen de ejecución
+0363 | Límite exacto | 1970-01-01 20:50:24 -> 1970-01-01 20:50:24 | Esperado: [] | JS: OK según resumen de ejecución
+0364 | Límite exacto | 1970-01-01 20:50:26 -> 1970-01-01 20:50:26 | Esperado: [] | JS: OK según resumen de ejecución
+0365 | Límite exacto | 1970-01-01 20:50:24 -> 1970-01-01 20:50:26 | Esperado: [75025] | JS: OK según resumen de ejecución
+0366 | Límite exacto | 1970-01-02 09:43:13 -> 1970-01-02 09:43:13 | Esperado: [121393] | JS: OK según resumen de ejecución
+0367 | Límite exacto | 1970-01-02 09:43:12 -> 1970-01-02 09:43:12 | Esperado: [] | JS: OK según resumen de ejecución
+0368 | Límite exacto | 1970-01-02 09:43:14 -> 1970-01-02 09:43:14 | Esperado: [] | JS: OK según resumen de ejecución
+0369 | Límite exacto | 1970-01-02 09:43:12 -> 1970-01-02 09:43:14 | Esperado: [121393] | JS: OK según resumen de ejecución
+0370 | Límite exacto | 1970-01-03 06:33:38 -> 1970-01-03 06:33:38 | Esperado: [196418] | JS: OK según resumen de ejecución
+0371 | Límite exacto | 1970-01-03 06:33:37 -> 1970-01-03 06:33:37 | Esperado: [] | JS: OK según resumen de ejecución
+0372 | Límite exacto | 1970-01-03 06:33:39 -> 1970-01-03 06:33:39 | Esperado: [] | JS: OK según resumen de ejecución
+0373 | Límite exacto | 1970-01-03 06:33:37 -> 1970-01-03 06:33:39 | Esperado: [196418] | JS: OK según resumen de ejecución
+0374 | Límite exacto | 1970-01-04 16:16:51 -> 1970-01-04 16:16:51 | Esperado: [317811] | JS: OK según resumen de ejecución
+0375 | Límite exacto | 1970-01-04 16:16:50 -> 1970-01-04 16:16:50 | Esperado: [] | JS: OK según resumen de ejecución
+0376 | Límite exacto | 1970-01-04 16:16:52 -> 1970-01-04 16:16:52 | Esperado: [] | JS: OK según resumen de ejecución
+0377 | Límite exacto | 1970-01-04 16:16:50 -> 1970-01-04 16:16:52 | Esperado: [317811] | JS: OK según resumen de ejecución
+0378 | Límite exacto | 1970-01-06 22:50:29 -> 1970-01-06 22:50:29 | Esperado: [514229] | JS: OK según resumen de ejecución
+0379 | Límite exacto | 1970-01-06 22:50:28 -> 1970-01-06 22:50:28 | Esperado: [] | JS: OK según resumen de ejecución
+0380 | Límite exacto | 1970-01-06 22:50:30 -> 1970-01-06 22:50:30 | Esperado: [] | JS: OK según resumen de ejecución
+0381 | Límite exacto | 1970-01-06 22:50:28 -> 1970-01-06 22:50:30 | Esperado: [514229] | JS: OK según resumen de ejecución
+0382 | Límite exacto | 1970-01-10 15:07:20 -> 1970-01-10 15:07:20 | Esperado: [832040] | JS: OK según resumen de ejecución
+0383 | Límite exacto | 1970-01-10 15:07:19 -> 1970-01-10 15:07:19 | Esperado: [] | JS: OK según resumen de ejecución
+0384 | Límite exacto | 1970-01-10 15:07:21 -> 1970-01-10 15:07:21 | Esperado: [] | JS: OK según resumen de ejecución
+0385 | Límite exacto | 1970-01-10 15:07:19 -> 1970-01-10 15:07:21 | Esperado: [832040] | JS: OK según resumen de ejecución
+0386 | Límite exacto | 1970-01-16 13:57:49 -> 1970-01-16 13:57:49 | Esperado: [1346269] | JS: OK según resumen de ejecución
+0387 | Límite exacto | 1970-01-16 13:57:48 -> 1970-01-16 13:57:48 | Esperado: [] | JS: OK según resumen de ejecución
+0388 | Límite exacto | 1970-01-16 13:57:50 -> 1970-01-16 13:57:50 | Esperado: [] | JS: OK según resumen de ejecución
+0389 | Límite exacto | 1970-01-16 13:57:48 -> 1970-01-16 13:57:50 | Esperado: [1346269] | JS: OK según resumen de ejecución
+0390 | Límite exacto | 1970-01-26 05:05:09 -> 1970-01-26 05:05:09 | Esperado: [2178309] | JS: OK según resumen de ejecución
+0391 | Límite exacto | 1970-01-26 05:05:08 -> 1970-01-26 05:05:08 | Esperado: [] | JS: OK según resumen de ejecución
+0392 | Límite exacto | 1970-01-26 05:05:10 -> 1970-01-26 05:05:10 | Esperado: [] | JS: OK según resumen de ejecución
+0393 | Límite exacto | 1970-01-26 05:05:08 -> 1970-01-26 05:05:10 | Esperado: [2178309] | JS: OK según resumen de ejecución
+0394 | Límite exacto | 1970-02-10 19:02:58 -> 1970-02-10 19:02:58 | Esperado: [3524578] | JS: OK según resumen de ejecución
+0395 | Límite exacto | 1970-02-10 19:02:57 -> 1970-02-10 19:02:57 | Esperado: [] | JS: OK según resumen de ejecución
+0396 | Límite exacto | 1970-02-10 19:02:59 -> 1970-02-10 19:02:59 | Esperado: [] | JS: OK según resumen de ejecución
+0397 | Límite exacto | 1970-02-10 19:02:57 -> 1970-02-10 19:02:59 | Esperado: [3524578] | JS: OK según resumen de ejecución
+0398 | Límite exacto | 1970-03-08 00:08:07 -> 1970-03-08 00:08:07 | Esperado: [5702887] | JS: OK según resumen de ejecución
+0399 | Límite exacto | 1970-03-08 00:08:06 -> 1970-03-08 00:08:06 | Esperado: [] | JS: OK según resumen de ejecución
+0400 | Límite exacto | 1970-03-08 00:08:08 -> 1970-03-08 00:08:08 | Esperado: [] | JS: OK según resumen de ejecución
+0401 | Límite exacto | 1970-03-08 00:08:06 -> 1970-03-08 00:08:08 | Esperado: [5702887] | JS: OK según resumen de ejecución
+0402 | Límite exacto | 1970-04-17 19:11:05 -> 1970-04-17 19:11:05 | Esperado: [9227465] | JS: OK según resumen de ejecución
+0403 | Límite exacto | 1970-04-17 19:11:04 -> 1970-04-17 19:11:04 | Esperado: [] | JS: OK según resumen de ejecución
+0404 | Límite exacto | 1970-04-17 19:11:06 -> 1970-04-17 19:11:06 | Esperado: [] | JS: OK según resumen de ejecución
+0405 | Límite exacto | 1970-04-17 19:11:04 -> 1970-04-17 19:11:06 | Esperado: [9227465] | JS: OK según resumen de ejecución
+0406 | Límite exacto | 1970-06-22 19:19:12 -> 1970-06-22 19:19:12 | Esperado: [14930352] | JS: OK según resumen de ejecución
+0407 | Límite exacto | 1970-06-22 19:19:11 -> 1970-06-22 19:19:11 | Esperado: [] | JS: OK según resumen de ejecución
+0408 | Límite exacto | 1970-06-22 19:19:13 -> 1970-06-22 19:19:13 | Esperado: [] | JS: OK según resumen de ejecución
+0409 | Límite exacto | 1970-06-22 19:19:11 -> 1970-06-22 19:19:13 | Esperado: [14930352] | JS: OK según resumen de ejecución
+0410 | Límite exacto | 1970-10-07 14:30:17 -> 1970-10-07 14:30:17 | Esperado: [24157817] | JS: OK según resumen de ejecución
+0411 | Límite exacto | 1970-10-07 14:30:16 -> 1970-10-07 14:30:16 | Esperado: [] | JS: OK según resumen de ejecución
+0412 | Límite exacto | 1970-10-07 14:30:18 -> 1970-10-07 14:30:18 | Esperado: [] | JS: OK según resumen de ejecución
+0413 | Límite exacto | 1970-10-07 14:30:16 -> 1970-10-07 14:30:18 | Esperado: [24157817] | JS: OK según resumen de ejecución
+0414 | Límite exacto | 1971-03-29 09:49:29 -> 1971-03-29 09:49:29 | Esperado: [39088169] | JS: OK según resumen de ejecución
+0415 | Límite exacto | 1971-03-29 09:49:28 -> 1971-03-29 09:49:28 | Esperado: [] | JS: OK según resumen de ejecución
+0416 | Límite exacto | 1971-03-29 09:49:30 -> 1971-03-29 09:49:30 | Esperado: [] | JS: OK según resumen de ejecución
+0417 | Límite exacto | 1971-03-29 09:49:28 -> 1971-03-29 09:49:30 | Esperado: [39088169] | JS: OK según resumen de ejecución
+0418 | Límite exacto | 1972-01-03 00:19:46 -> 1972-01-03 00:19:46 | Esperado: [63245986] | JS: OK según resumen de ejecución
+0419 | Límite exacto | 1972-01-03 00:19:45 -> 1972-01-03 00:19:45 | Esperado: [] | JS: OK según resumen de ejecución
+0420 | Límite exacto | 1972-01-03 00:19:47 -> 1972-01-03 00:19:47 | Esperado: [] | JS: OK según resumen de ejecución
+0421 | Límite exacto | 1972-01-03 00:19:45 -> 1972-01-03 00:19:47 | Esperado: [63245986] | JS: OK según resumen de ejecución
+0422 | Límite exacto | 1973-03-30 10:09:15 -> 1973-03-30 10:09:15 | Esperado: [102334155] | JS: OK según resumen de ejecución
+0423 | Límite exacto | 1973-03-30 10:09:14 -> 1973-03-30 10:09:14 | Esperado: [] | JS: OK según resumen de ejecución
+0424 | Límite exacto | 1973-03-30 10:09:16 -> 1973-03-30 10:09:16 | Esperado: [] | JS: OK según resumen de ejecución
+0425 | Límite exacto | 1973-03-30 10:09:14 -> 1973-03-30 10:09:16 | Esperado: [102334155] | JS: OK según resumen de ejecución
+0426 | Límite exacto | 1975-04-01 10:29:01 -> 1975-04-01 10:29:01 | Esperado: [165580141] | JS: OK según resumen de ejecución
+0427 | Límite exacto | 1975-04-01 10:29:00 -> 1975-04-01 10:29:00 | Esperado: [] | JS: OK según resumen de ejecución
+0428 | Límite exacto | 1975-04-01 10:29:02 -> 1975-04-01 10:29:02 | Esperado: [] | JS: OK según resumen de ejecución
+0429 | Límite exacto | 1975-04-01 10:29:00 -> 1975-04-01 10:29:02 | Esperado: [165580141] | JS: OK según resumen de ejecución
+0430 | Límite exacto | 1978-06-28 20:38:16 -> 1978-06-28 20:38:16 | Esperado: [267914296] | JS: OK según resumen de ejecución
+0431 | Límite exacto | 1978-06-28 20:38:15 -> 1978-06-28 20:38:15 | Esperado: [] | JS: OK según resumen de ejecución
+0432 | Límite exacto | 1978-06-28 20:38:17 -> 1978-06-28 20:38:17 | Esperado: [] | JS: OK según resumen de ejecución
+0433 | Límite exacto | 1978-06-28 20:38:15 -> 1978-06-28 20:38:17 | Esperado: [267914296] | JS: OK según resumen de ejecución
+0434 | Límite exacto | 1983-09-27 07:07:17 -> 1983-09-27 07:07:17 | Esperado: [433494437] | JS: OK según resumen de ejecución
+0435 | Límite exacto | 1983-09-27 07:07:16 -> 1983-09-27 07:07:16 | Esperado: [] | JS: OK según resumen de ejecución
+0436 | Límite exacto | 1983-09-27 07:07:18 -> 1983-09-27 07:07:18 | Esperado: [] | JS: OK según resumen de ejecución
+0437 | Límite exacto | 1983-09-27 07:07:16 -> 1983-09-27 07:07:18 | Esperado: [433494437] | JS: OK según resumen de ejecución
+0438 | Límite exacto | 1992-03-24 03:45:33 -> 1992-03-24 03:45:33 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0439 | Límite exacto | 1992-03-24 03:45:32 -> 1992-03-24 03:45:32 | Esperado: [] | JS: OK según resumen de ejecución
+0440 | Límite exacto | 1992-03-24 03:45:34 -> 1992-03-24 03:45:34 | Esperado: [] | JS: OK según resumen de ejecución
+0441 | Límite exacto | 1992-03-24 03:45:32 -> 1992-03-24 03:45:34 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0442 | Límite exacto | 2005-12-18 10:52:50 -> 2005-12-18 10:52:50 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0443 | Límite exacto | 2005-12-18 10:52:49 -> 2005-12-18 10:52:49 | Esperado: [] | JS: OK según resumen de ejecución
+0444 | Límite exacto | 2005-12-18 10:52:51 -> 2005-12-18 10:52:51 | Esperado: [] | JS: OK según resumen de ejecución
+0445 | Límite exacto | 2005-12-18 10:52:49 -> 2005-12-18 10:52:51 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0446 | Límite exacto | 2028-03-10 14:38:23 -> 2028-03-10 14:38:23 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0447 | Límite exacto | 2028-03-10 14:38:22 -> 2028-03-10 14:38:22 | Esperado: [] | JS: OK según resumen de ejecución
+0448 | Límite exacto | 2028-03-10 14:38:24 -> 2028-03-10 14:38:24 | Esperado: [] | JS: OK según resumen de ejecución
+0449 | Límite exacto | 2028-03-10 14:38:22 -> 2028-03-10 14:38:24 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0450 | Límite exacto | 2064-02-26 01:31:13 -> 2064-02-26 01:31:13 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0451 | Límite exacto | 2064-02-26 01:31:12 -> 2064-02-26 01:31:12 | Esperado: [] | JS: OK según resumen de ejecución
+0452 | Límite exacto | 2064-02-26 01:31:14 -> 2064-02-26 01:31:14 | Esperado: [] | JS: OK según resumen de ejecución
+0453 | Límite exacto | 2064-02-26 01:31:12 -> 2064-02-26 01:31:14 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0454 | Límite exacto | 2122-05-06 16:09:36 -> 2122-05-06 16:09:36 | Esperado: [4807526976] | JS: OK según resumen de ejecución
+0455 | Límite exacto | 2122-05-06 16:09:35 -> 2122-05-06 16:09:35 | Esperado: [] | JS: OK según resumen de ejecución
+0456 | Límite exacto | 2122-05-06 16:09:37 -> 2122-05-06 16:09:37 | Esperado: [] | JS: OK según resumen de ejecución
+0457 | Límite exacto | 2122-05-06 16:09:35 -> 2122-05-06 16:09:37 | Esperado: [4807526976] | JS: OK según resumen de ejecución
+0458 | Límite exacto | 2216-07-01 17:40:49 -> 2216-07-01 17:40:49 | Esperado: [7778742049] | JS: OK según resumen de ejecución
+0459 | Límite exacto | 2216-07-01 17:40:48 -> 2216-07-01 17:40:48 | Esperado: [] | JS: OK según resumen de ejecución
+0460 | Límite exacto | 2216-07-01 17:40:50 -> 2216-07-01 17:40:50 | Esperado: [] | JS: OK según resumen de ejecución
+0461 | Límite exacto | 2216-07-01 17:40:48 -> 2216-07-01 17:40:50 | Esperado: [7778742049] | JS: OK según resumen de ejecución
+0462 | Límite exacto | 2368-11-04 09:50:25 -> 2368-11-04 09:50:25 | Esperado: [12586269025] | JS: OK según resumen de ejecución
+0463 | Límite exacto | 2368-11-04 09:50:24 -> 2368-11-04 09:50:24 | Esperado: [] | JS: OK según resumen de ejecución
+0464 | Límite exacto | 2368-11-04 09:50:26 -> 2368-11-04 09:50:26 | Esperado: [] | JS: OK según resumen de ejecución
+0465 | Límite exacto | 2368-11-04 09:50:24 -> 2368-11-04 09:50:26 | Esperado: [12586269025] | JS: OK según resumen de ejecución
+0466 | Límite exacto | 2615-05-06 03:31:14 -> 2615-05-06 03:31:14 | Esperado: [20365011074] | JS: OK según resumen de ejecución
+0467 | Límite exacto | 2615-05-06 03:31:13 -> 2615-05-06 03:31:13 | Esperado: [] | JS: OK según resumen de ejecución
+0468 | Límite exacto | 2615-05-06 03:31:15 -> 2615-05-06 03:31:15 | Esperado: [] | JS: OK según resumen de ejecución
+0469 | Límite exacto | 2615-05-06 03:31:13 -> 2615-05-06 03:31:15 | Esperado: [20365011074] | JS: OK según resumen de ejecución
+0470 | Límite exacto | 3014-03-09 13:21:39 -> 3014-03-09 13:21:39 | Esperado: [32951280099] | JS: OK según resumen de ejecución
+0471 | Límite exacto | 3014-03-09 13:21:38 -> 3014-03-09 13:21:38 | Esperado: [] | JS: OK según resumen de ejecución
+0472 | Límite exacto | 3014-03-09 13:21:40 -> 3014-03-09 13:21:40 | Esperado: [] | JS: OK según resumen de ejecución
+0473 | Límite exacto | 3014-03-09 13:21:38 -> 3014-03-09 13:21:40 | Esperado: [32951280099] | JS: OK según resumen de ejecución
+0474 | Límite exacto | 3659-07-11 16:52:53 -> 3659-07-11 16:52:53 | Esperado: [53316291173] | JS: OK según resumen de ejecución
+0475 | Límite exacto | 3659-07-11 16:52:52 -> 3659-07-11 16:52:52 | Esperado: [] | JS: OK según resumen de ejecución
+0476 | Límite exacto | 3659-07-11 16:52:54 -> 3659-07-11 16:52:54 | Esperado: [] | JS: OK según resumen de ejecución
+0477 | Límite exacto | 3659-07-11 16:52:52 -> 3659-07-11 16:52:54 | Esperado: [53316291173] | JS: OK según resumen de ejecución
+0478 | Límite exacto | 4703-09-18 06:14:32 -> 4703-09-18 06:14:32 | Esperado: [86267571272] | JS: OK según resumen de ejecución
+0479 | Límite exacto | 4703-09-18 06:14:31 -> 4703-09-18 06:14:31 | Esperado: [] | JS: OK según resumen de ejecución
+0480 | Límite exacto | 4703-09-18 06:14:33 -> 4703-09-18 06:14:33 | Esperado: [] | JS: OK según resumen de ejecución
+0481 | Límite exacto | 4703-09-18 06:14:31 -> 4703-09-18 06:14:33 | Esperado: [86267571272] | JS: OK según resumen de ejecución
+0482 | Límite exacto | 6393-03-27 23:07:25 -> 6393-03-27 23:07:25 | Esperado: [139583862445] | JS: OK según resumen de ejecución
+0483 | Límite exacto | 6393-03-27 23:07:24 -> 6393-03-27 23:07:24 | Esperado: [] | JS: OK según resumen de ejecución
+0484 | Límite exacto | 6393-03-27 23:07:26 -> 6393-03-27 23:07:26 | Esperado: [] | JS: OK según resumen de ejecución
+0485 | Límite exacto | 6393-03-27 23:07:24 -> 6393-03-27 23:07:26 | Esperado: [139583862445] | JS: OK según resumen de ejecución
+0486 | Límite exacto | 9126-12-13 05:21:57 -> 9126-12-13 05:21:57 | Esperado: [225851433717] | JS: OK según resumen de ejecución
+0487 | Límite exacto | 9126-12-13 05:21:56 -> 9126-12-13 05:21:56 | Esperado: [] | JS: OK según resumen de ejecución
+0488 | Límite exacto | 9126-12-13 05:21:58 -> 9126-12-13 05:21:58 | Esperado: [] | JS: OK según resumen de ejecución
+0489 | Límite exacto | 9126-12-13 05:21:56 -> 9126-12-13 05:21:58 | Esperado: [225851433717] | JS: OK según resumen de ejecución
+0490 | Aleatorio | 1941-02-02 03:34:28 -> 1940-07-25 12:34:27 | Esperado: [] | JS: OK según resumen de ejecución
+0491 | Aleatorio | 2012-03-27 08:19:34 -> 2024-09-21 04:15:57 | Esperado: [] | JS: OK según resumen de ejecución
+0492 | Aleatorio | 2062-03-02 17:43:20 -> 1953-08-14 10:13:11 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0493 | Aleatorio | 2005-10-20 17:19:38 -> 2012-12-10 11:52:33 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0494 | Aleatorio | 2019-06-11 05:21:48 -> 2044-12-09 10:58:35 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0495 | Aleatorio | 1943-09-27 02:16:30 -> 2039-07-18 11:38:45 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0496 | Aleatorio | 2069-10-04 13:40:48 -> 1948-05-03 23:01:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0497 | Aleatorio | 2033-07-12 13:48:02 -> 2000-12-16 06:33:45 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0498 | Aleatorio | 1992-04-10 05:28:52 -> 2068-11-25 23:42:27 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0499 | Aleatorio | 1993-08-02 12:34:46 -> 2067-12-26 02:08:13 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0500 | Aleatorio | 2073-07-20 22:39:04 -> 2028-08-22 15:50:31 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0501 | Aleatorio | 1995-11-14 04:18:02 -> 2006-05-09 07:32:33 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0502 | Aleatorio | 1977-05-30 22:39:56 -> 1995-12-04 09:39:55 | Esperado: [267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0503 | Aleatorio | 2030-03-23 04:51:26 -> 1959-06-14 02:43:33 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0504 | Aleatorio | 1950-05-24 16:02:56 -> 2054-05-13 04:10:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0505 | Aleatorio | 1980-09-18 18:54:26 -> 1939-04-11 09:48:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0506 | Aleatorio | 2001-04-13 05:38:44 -> 1978-01-04 07:38:27 | Esperado: [267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0507 | Aleatorio | 2016-04-18 03:08:38 -> 2069-04-11 23:09:17 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0508 | Aleatorio | 1940-06-01 17:09:44 -> 2044-06-08 18:26:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0509 | Aleatorio | 1979-06-13 17:56:26 -> 1982-01-07 15:32:49 | Esperado: [] | JS: OK según resumen de ejecución
+0510 | Aleatorio | 2068-04-14 15:13:16 -> 2012-09-25 21:07:07 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0511 | Aleatorio | 2029-02-15 16:53:50 -> 2027-09-22 19:47:49 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0512 | Aleatorio | 2023-02-28 02:46:24 -> 1960-04-04 16:16:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0513 | Aleatorio | 2064-10-03 22:56:50 -> 2042-10-04 17:07:53 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0514 | Aleatorio | 2000-07-08 20:25:24 -> 2037-01-28 15:53:39 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0515 | Aleatorio | 1983-06-20 10:50:46 -> 2035-04-22 00:39:09 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0516 | Aleatorio | 2016-09-17 16:09:12 -> 2041-12-10 10:13:59 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0517 | Aleatorio | 1998-07-27 13:35:22 -> 1966-05-06 12:59:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0518 | Aleatorio | 2000-07-03 02:03:08 -> 2029-10-02 11:05:47 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0519 | Aleatorio | 2009-03-22 10:58:54 -> 2057-02-01 03:26:45 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0520 | Aleatorio | 1991-08-11 16:01:20 -> 2064-04-16 21:02:39 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0521 | Aleatorio | 2039-05-02 10:33:38 -> 1957-10-03 06:40:57 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0522 | Aleatorio | 2031-07-26 08:59:48 -> 1985-12-20 17:08:35 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0523 | Aleatorio | 1987-01-25 11:30:30 -> 2046-04-04 23:39:41 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0524 | Aleatorio | 2046-09-24 16:10:32 -> 1962-04-12 21:00:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0525 | Aleatorio | 1954-07-04 10:09:46 -> 1993-04-22 02:47:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0526 | Aleatorio | 2057-05-04 00:24:12 -> 2036-10-11 01:34:19 | Esperado: [] | JS: OK según resumen de ejecución
+0527 | Aleatorio | 2011-03-29 06:52:46 -> 1972-01-11 02:16:37 | Esperado: [102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0528 | Aleatorio | 1991-08-28 13:39:44 -> 2056-09-19 23:23:43 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0529 | Aleatorio | 2049-01-02 23:44:18 -> 1988-11-29 11:50:33 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0530 | Aleatorio | 2051-08-07 21:55:32 -> 2032-07-11 18:23:31 | Esperado: [] | JS: OK según resumen de ejecución
+0531 | Aleatorio | 2010-03-18 16:47:34 -> 2060-03-11 12:36:29 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0532 | Aleatorio | 2024-03-26 21:16:56 -> 2063-07-25 14:58:15 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0533 | Aleatorio | 1990-07-24 21:20:58 -> 2044-11-29 07:50:41 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0534 | Aleatorio | 2050-08-20 08:59:40 -> 1951-06-10 13:39:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0535 | Aleatorio | 2022-05-07 07:19:42 -> 2021-06-21 12:01:25 | Esperado: [] | JS: OK según resumen de ejecución
+0536 | Aleatorio | 1953-08-06 15:55:28 -> 2017-02-02 00:34:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0537 | Aleatorio | 2059-04-26 23:43:30 -> 1950-11-03 15:39:05 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0538 | Aleatorio | 1975-12-08 20:10:12 -> 2044-06-21 23:33:07 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0539 | Aleatorio | 2037-09-27 16:27:34 -> 1989-07-28 07:57:17 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0540 | Aleatorio | 1962-10-16 17:06:32 -> 1976-09-14 10:48:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141] | JS: OK según resumen de ejecución
+0541 | Aleatorio | 2058-04-02 19:59:06 -> 1991-08-30 17:12:01 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0542 | Aleatorio | 2043-11-01 03:23:56 -> 2036-01-03 12:27:39 | Esperado: [] | JS: OK según resumen de ejecución
+0543 | Aleatorio | 1950-08-19 05:49:18 -> 2038-09-26 09:21:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0544 | Aleatorio | 2052-12-13 15:50:24 -> 2014-06-14 00:09:03 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0545 | Aleatorio | 1967-05-10 01:16:34 -> 2061-04-06 14:16:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0546 | Aleatorio | 1992-10-01 19:03:16 -> 1966-03-22 02:15:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0547 | Aleatorio | 2030-09-15 10:09:10 -> 2050-01-10 15:46:53 | Esperado: [] | JS: OK según resumen de ejecución
+0548 | Aleatorio | 2074-05-27 12:22:00 -> 1938-10-25 17:23:51 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0549 | Aleatorio | 2027-11-20 00:18:34 -> 1941-04-18 23:38:25 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0550 | Aleatorio | 1986-03-16 23:39:08 -> 1953-03-10 03:06:51 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0551 | Aleatorio | 2007-11-17 13:48:30 -> 2062-06-26 02:25:57 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0552 | Aleatorio | 2072-06-27 05:54:24 -> 1979-10-04 10:57:51 | Esperado: [433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0553 | Aleatorio | 1984-07-14 03:51:30 -> 2064-11-17 20:19:05 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0554 | Aleatorio | 2061-03-22 01:24:20 -> 1963-06-23 13:44:51 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0555 | Aleatorio | 2036-12-12 21:39:34 -> 2020-04-25 17:35:57 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0556 | Aleatorio | 1995-06-09 11:02:16 -> 1985-02-13 16:17:59 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0557 | Aleatorio | 2071-05-04 05:10:02 -> 2043-02-28 11:22:41 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0558 | Aleatorio | 2027-08-03 06:13:00 -> 1999-07-17 14:29:47 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0559 | Aleatorio | 2003-07-22 12:07:26 -> 2004-12-23 12:04:21 | Esperado: [] | JS: OK según resumen de ejecución
+0560 | Aleatorio | 1989-02-26 14:59:44 -> 1986-07-30 21:27:27 | Esperado: [] | JS: OK según resumen de ejecución
+0561 | Aleatorio | 2066-09-10 21:33:06 -> 1990-06-02 23:52:41 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0562 | Aleatorio | 1954-01-17 00:34:28 -> 2023-06-13 16:50:43 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0563 | Aleatorio | 2029-06-26 04:13:26 -> 1999-05-18 03:20:45 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0564 | Aleatorio | 2054-01-22 09:38:16 -> 1957-06-17 07:14:15 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0565 | Aleatorio | 1956-01-18 05:26:18 -> 2020-05-09 02:48:49 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0566 | Aleatorio | 2016-07-02 09:07:08 -> 2025-03-06 20:49:47 | Esperado: [] | JS: OK según resumen de ejecución
+0567 | Aleatorio | 1999-10-16 15:07:58 -> 2000-11-04 13:23:33 | Esperado: [] | JS: OK según resumen de ejecución
+0568 | Aleatorio | 2016-08-14 23:22:24 -> 1987-05-27 04:08:47 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0569 | Aleatorio | 2024-08-30 01:18:26 -> 1954-12-29 04:11:05 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0570 | Aleatorio | 1980-06-24 23:48:52 -> 1963-05-11 11:22:27 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0571 | Aleatorio | 2017-01-27 22:48:22 -> 1938-06-24 18:08:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0572 | Aleatorio | 1951-10-07 15:31:36 -> 2057-03-11 07:20:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0573 | Aleatorio | 1972-03-07 01:07:22 -> 2062-11-21 02:00:01 | Esperado: [102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0574 | Aleatorio | 1951-01-01 02:23:08 -> 1986-09-04 12:58:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0575 | Aleatorio | 2013-08-28 17:34:22 -> 1939-03-22 06:32:05 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0576 | Aleatorio | 1967-04-16 13:22:08 -> 1958-03-27 15:29:35 | Esperado: [] | JS: OK según resumen de ejecución
+0577 | Aleatorio | 2043-02-23 00:37:06 -> 1968-06-14 13:19:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0578 | Aleatorio | 1940-01-30 11:32:04 -> 1983-05-02 13:26:27 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0579 | Aleatorio | 2018-09-21 21:52:06 -> 1989-12-29 07:52:13 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0580 | Aleatorio | 2030-10-22 20:10:16 -> 2037-02-08 09:46:15 | Esperado: [] | JS: OK según resumen de ejecución
+0581 | Aleatorio | 1954-06-05 07:49:46 -> 1951-07-20 21:59:13 | Esperado: [] | JS: OK según resumen de ejecución
+0582 | Aleatorio | 2021-03-09 23:03:56 -> 1955-07-28 19:50:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0583 | Aleatorio | 1991-08-28 02:20:30 -> 1948-08-12 12:43:33 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0584 | Aleatorio | 1975-05-06 12:45:04 -> 2043-03-24 07:46:55 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0585 | Aleatorio | 1974-09-15 18:57:06 -> 2009-12-14 08:53:13 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0586 | Aleatorio | 1981-10-23 07:08:52 -> 1994-06-05 20:29:07 | Esperado: [433494437, 701408733] | JS: OK según resumen de ejecución
+0587 | Aleatorio | 2038-02-22 01:09:42 -> 2039-07-15 09:56:13 | Esperado: [] | JS: OK según resumen de ejecución
+0588 | Aleatorio | 1955-09-25 17:27:20 -> 2026-07-12 19:52:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0589 | Aleatorio | 2073-01-25 07:23:22 -> 1951-01-18 04:17:05 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0590 | Aleatorio | 1971-04-04 09:53:48 -> 1990-10-13 03:18:51 | Esperado: [63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0591 | Aleatorio | 2056-05-20 09:13:34 -> 2065-03-01 07:30:13 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0592 | Aleatorio | 1994-11-16 07:52:00 -> 2018-10-02 16:38:23 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0593 | Aleatorio | 1994-09-30 13:53:22 -> 1968-05-25 16:06:33 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0594 | Aleatorio | 1966-02-03 15:44:20 -> 2035-06-03 04:05:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0595 | Aleatorio | 2038-03-31 23:30:46 -> 2054-09-22 22:50:53 | Esperado: [] | JS: OK según resumen de ejecución
+0596 | Aleatorio | 1980-10-22 00:56:40 -> 1995-06-04 02:46:31 | Esperado: [433494437, 701408733] | JS: OK según resumen de ejecución
+0597 | Aleatorio | 1991-11-15 12:48:58 -> 2069-12-20 20:40:49 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0598 | Aleatorio | 1958-08-12 21:09:16 -> 2010-12-31 17:11:07 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0599 | Aleatorio | 2072-09-26 03:16:30 -> 2036-12-28 04:24:53 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0600 | Aleatorio | 1978-07-06 09:08:00 -> 1982-06-10 22:47:43 | Esperado: [] | JS: OK según resumen de ejecución
+0601 | Aleatorio | 2031-08-04 03:01:54 -> 1991-03-16 21:28:57 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0602 | Aleatorio | 2051-09-25 16:58:12 -> 2009-02-13 14:29:07 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0603 | Aleatorio | 2051-09-22 13:04:54 -> 2025-08-26 00:22:53 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0604 | Aleatorio | 2039-11-08 01:36:24 -> 2035-02-05 13:41:43 | Esperado: [] | JS: OK según resumen de ejecución
+0605 | Aleatorio | 2067-06-18 14:19:54 -> 2001-04-02 03:24:17 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0606 | Aleatorio | 2052-01-08 03:47:24 -> 1939-04-22 19:02:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0607 | Aleatorio | 2030-09-02 21:59:58 -> 1945-02-26 09:32:21 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0608 | Aleatorio | 2056-01-18 20:32:00 -> 1953-05-14 02:04:15 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0609 | Aleatorio | 2013-02-26 12:43:30 -> 2016-06-15 19:29:45 | Esperado: [] | JS: OK según resumen de ejecución
+0610 | Aleatorio | 2057-12-13 15:44:52 -> 1963-01-30 22:48:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0611 | Aleatorio | 2019-06-04 20:40:38 -> 2041-05-29 20:13:33 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0612 | Aleatorio | 2060-12-21 15:46:48 -> 1958-06-03 07:56:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0613 | Aleatorio | 1962-10-21 18:26:34 -> 2015-04-25 00:36:01 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0614 | Aleatorio | 2001-11-29 07:30:36 -> 1983-11-16 00:35:23 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0615 | Aleatorio | 2019-09-12 15:09:34 -> 2008-01-06 09:11:17 | Esperado: [] | JS: OK según resumen de ejecución
+0616 | Aleatorio | 2032-08-02 00:45:04 -> 2016-08-28 01:15:27 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0617 | Aleatorio | 1977-07-21 20:19:14 -> 1985-07-22 19:44:57 | Esperado: [267914296, 433494437] | JS: OK según resumen de ejecución
+0618 | Aleatorio | 2051-04-24 07:07:48 -> 1961-12-31 08:07:47 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0619 | Aleatorio | 2037-01-13 04:29:10 -> 1958-05-19 01:12:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0620 | Aleatorio | 2009-02-03 16:11:36 -> 1988-10-24 14:39:51 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0621 | Aleatorio | 1982-09-10 00:26:18 -> 1947-10-31 05:11:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0622 | Aleatorio | 1963-06-10 12:09:16 -> 1965-12-22 00:44:11 | Esperado: [] | JS: OK según resumen de ejecución
+0623 | Aleatorio | 2067-04-03 14:04:46 -> 1977-04-11 10:11:17 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0624 | Aleatorio | 1975-06-14 20:04:48 -> 2059-10-23 02:34:39 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0625 | Aleatorio | 2047-07-21 09:57:38 -> 2055-11-22 06:03:53 | Esperado: [] | JS: OK según resumen de ejecución
+0626 | Aleatorio | 1979-12-15 15:56:04 -> 1960-02-13 20:19:47 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0627 | Aleatorio | 2057-05-14 16:55:02 -> 2021-03-01 17:49:01 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0628 | Aleatorio | 2064-07-31 17:27:36 -> 1952-03-02 23:27:03 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0629 | Aleatorio | 1959-06-01 04:24:26 -> 1956-10-14 11:52:49 | Esperado: [] | JS: OK según resumen de ejecución
+0630 | Aleatorio | 1994-08-06 08:50:04 -> 2008-12-24 15:19:07 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0631 | Aleatorio | 1977-02-03 12:57:50 -> 2031-02-28 07:20:53 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0632 | Aleatorio | 1984-07-15 18:30:08 -> 2053-05-20 06:01:51 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0633 | Aleatorio | 1996-10-06 08:57:06 -> 1996-11-17 00:46:17 | Esperado: [] | JS: OK según resumen de ejecución
+0634 | Aleatorio | 1988-05-02 00:42:12 -> 1945-11-06 15:59:47 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0635 | Aleatorio | 2000-12-08 02:51:34 -> 1986-06-18 15:32:45 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0636 | Aleatorio | 1985-04-15 06:44:40 -> 1965-11-05 14:04:07 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0637 | Aleatorio | 2043-11-08 21:51:06 -> 2054-08-17 15:54:09 | Esperado: [] | JS: OK según resumen de ejecución
+0638 | Aleatorio | 1962-08-25 04:29:00 -> 2002-06-26 16:38:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0639 | Aleatorio | 1984-04-05 09:02:22 -> 2034-05-07 17:16:21 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0640 | Aleatorio | 1962-08-19 19:46:08 -> 2059-07-09 02:47:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0641 | Aleatorio | 2040-09-24 14:22:42 -> 1947-01-12 01:42:01 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0642 | Aleatorio | 2051-06-09 13:18:44 -> 1950-04-04 23:49:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0643 | Aleatorio | 2002-08-21 12:24:38 -> 2016-03-16 18:21:33 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0644 | Aleatorio | 1965-08-31 17:36:40 -> 2038-11-20 06:27:51 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0645 | Aleatorio | 1999-06-17 15:07:06 -> 2048-09-19 07:11:45 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0646 | Aleatorio | 1994-12-19 04:17:32 -> 2019-02-01 18:16:43 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0647 | Aleatorio | 2049-01-28 01:59:10 -> 2022-11-05 02:24:53 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0648 | Aleatorio | 2066-03-31 17:50:08 -> 1968-03-26 07:42:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0649 | Aleatorio | 1994-10-21 10:03:46 -> 1946-02-08 04:56:25 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0650 | Aleatorio | 2017-04-29 17:59:32 -> 2055-08-02 22:00:51 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0651 | Aleatorio | 1977-12-07 21:15:02 -> 2073-08-20 00:58:37 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0652 | Aleatorio | 1998-10-26 12:41:28 -> 1944-05-31 03:41:43 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0653 | Aleatorio | 1993-04-28 12:00:42 -> 2026-03-14 14:27:13 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0654 | Aleatorio | 1977-02-26 20:50:52 -> 2050-09-19 11:33:47 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0655 | Aleatorio | 1967-09-19 08:11:42 -> 2008-05-01 02:46:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0656 | Aleatorio | 2067-08-26 03:31:44 -> 2050-05-02 10:31:27 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0657 | Aleatorio | 2065-03-20 13:10:42 -> 2011-09-01 05:28:41 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0658 | Aleatorio | 2057-12-18 17:45:56 -> 1995-06-14 12:16:35 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0659 | Aleatorio | 2005-08-21 05:50:30 -> 1999-11-02 09:30:53 | Esperado: [] | JS: OK según resumen de ejecución
+0660 | Aleatorio | 2055-02-11 21:10:32 -> 2044-09-28 04:09:43 | Esperado: [] | JS: OK según resumen de ejecución
+0661 | Aleatorio | 2026-04-09 15:41:46 -> 2022-03-31 14:21:05 | Esperado: [] | JS: OK según resumen de ejecución
+0662 | Aleatorio | 2003-11-25 08:34:04 -> 2017-02-17 10:57:47 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0663 | Aleatorio | 2027-03-12 04:54:38 -> 2054-09-21 16:32:21 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0664 | Aleatorio | 1941-10-19 01:27:12 -> 2013-03-22 00:02:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0665 | Aleatorio | 2006-12-23 19:12:34 -> 1943-06-09 08:53:45 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0666 | Aleatorio | 2031-04-01 09:06:44 -> 1979-12-14 08:02:59 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0667 | Aleatorio | 2030-03-08 10:16:22 -> 1998-08-13 13:32:13 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0668 | Aleatorio | 1988-08-18 23:22:00 -> 1938-11-20 06:17:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0669 | Aleatorio | 2043-06-09 18:57:14 -> 1960-07-08 21:42:57 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0670 | Aleatorio | 2013-03-01 23:18:36 -> 2046-08-16 16:26:35 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0671 | Aleatorio | 2027-02-20 12:43:10 -> 1946-06-05 05:18:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0672 | Aleatorio | 2044-12-19 15:29:04 -> 1962-02-04 06:47:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0673 | Aleatorio | 2051-01-17 07:02:10 -> 1944-04-03 09:53:45 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0674 | Aleatorio | 2067-12-08 18:52:36 -> 2023-09-04 23:33:23 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0675 | Aleatorio | 1972-03-20 16:31:02 -> 2032-07-17 18:20:29 | Esperado: [102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0676 | Aleatorio | 1987-12-24 05:06:48 -> 1968-02-28 05:09:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0677 | Aleatorio | 2044-11-06 18:26:34 -> 2001-12-04 07:06:25 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0678 | Aleatorio | 1964-11-10 23:51:56 -> 1940-02-18 08:58:51 | Esperado: [] | JS: OK según resumen de ejecución
+0679 | Aleatorio | 2070-11-19 22:09:50 -> 1945-05-22 23:05:25 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0680 | Aleatorio | 2068-06-26 12:01:20 -> 2000-02-29 09:04:47 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0681 | Aleatorio | 2062-03-18 03:53:38 -> 2016-02-19 08:35:05 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0682 | Aleatorio | 2069-10-14 17:24:20 -> 1954-03-18 23:12:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0683 | Aleatorio | 1975-04-12 13:09:42 -> 2035-08-14 00:04:13 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0684 | Aleatorio | 1938-05-01 08:28:40 -> 1999-10-15 03:36:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0685 | Aleatorio | 2059-11-28 22:28:58 -> 1940-09-02 09:06:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0686 | Aleatorio | 2019-06-15 09:27:08 -> 1996-05-03 10:47:55 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0687 | Aleatorio | 1995-07-18 23:38:38 -> 2051-01-26 10:07:01 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0688 | Aleatorio | 2033-12-17 00:18:40 -> 1964-12-10 13:21:03 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0689 | Aleatorio | 2057-12-22 23:02:42 -> 2036-10-25 11:06:49 | Esperado: [] | JS: OK según resumen de ejecución
+0690 | Aleatorio | 2024-04-13 14:30:44 -> 1965-01-15 16:52:51 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0691 | Aleatorio | 1971-12-22 07:46:46 -> 1989-10-23 02:21:01 | Esperado: [63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0692 | Aleatorio | 2008-05-12 00:38:32 -> 1979-10-23 11:32:23 | Esperado: [433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0693 | Aleatorio | 1985-10-08 04:22:18 -> 1961-04-27 23:17:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0694 | Aleatorio | 2036-02-06 04:51:08 -> 2067-06-25 13:28:11 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0695 | Aleatorio | 2026-12-28 23:33:34 -> 1940-11-17 03:00:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0696 | Aleatorio | 2063-08-12 06:31:12 -> 1981-03-05 05:34:07 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0697 | Aleatorio | 2046-12-11 17:05:38 -> 1972-06-05 12:47:21 | Esperado: [102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0698 | Aleatorio | 2047-03-02 22:29:56 -> 1943-07-25 00:59:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0699 | Aleatorio | 2066-10-06 06:07:50 -> 2001-08-20 16:55:57 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0700 | Aleatorio | 2012-04-09 20:34:32 -> 1941-08-03 19:21:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0701 | Aleatorio | 1970-02-13 01:35:06 -> 2034-11-08 18:34:09 | Esperado: [5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0702 | Aleatorio | 2023-06-25 18:50:52 -> 1976-02-29 18:44:11 | Esperado: [267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0703 | Aleatorio | 2073-11-04 19:44:30 -> 1999-06-11 12:43:17 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0704 | Aleatorio | 2014-07-04 17:21:04 -> 2061-01-08 01:09:51 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0705 | Aleatorio | 2003-04-17 05:46:26 -> 1954-01-13 22:42:49 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0706 | Aleatorio | 2016-09-01 23:45:56 -> 2023-12-24 05:45:39 | Esperado: [] | JS: OK según resumen de ejecución
+0707 | Aleatorio | 1966-01-16 18:03:50 -> 1970-05-27 12:55:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465] | JS: OK según resumen de ejecución
+0708 | Aleatorio | 1996-09-22 23:56:24 -> 2014-04-26 19:22:15 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0709 | Aleatorio | 1977-05-14 08:08:58 -> 1995-03-21 09:45:21 | Esperado: [267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0710 | Aleatorio | 2046-03-29 00:46:20 -> 2068-04-01 13:47:55 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0711 | Aleatorio | 1974-02-22 22:10:54 -> 2034-02-28 08:27:33 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0712 | Aleatorio | 2065-06-26 16:56:48 -> 1976-06-23 11:58:39 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0713 | Aleatorio | 1977-05-07 18:12:18 -> 1945-11-27 21:00:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141] | JS: OK según resumen de ejecución
+0714 | Aleatorio | 2024-05-06 01:14:44 -> 2051-06-03 18:44:35 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0715 | Aleatorio | 2041-06-04 21:04:22 -> 2073-01-23 04:49:01 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0716 | Aleatorio | 2011-03-07 01:10:16 -> 2023-03-22 07:42:47 | Esperado: [] | JS: OK según resumen de ejecución
+0717 | Aleatorio | 2035-04-26 19:22:18 -> 2024-03-08 05:40:17 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0718 | Aleatorio | 1995-04-19 06:35:24 -> 1996-06-26 06:28:43 | Esperado: [] | JS: OK según resumen de ejecución
+0719 | Aleatorio | 2014-03-30 14:42:06 -> 2032-04-04 22:41:09 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0720 | Aleatorio | 1943-02-05 07:05:04 -> 1948-05-17 04:01:03 | Esperado: [] | JS: OK según resumen de ejecución
+0721 | Aleatorio | 2070-02-02 04:40:50 -> 1958-02-28 13:56:25 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0722 | Aleatorio | 2009-04-18 02:00:52 -> 1998-09-30 01:38:43 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0723 | Aleatorio | 1943-03-20 23:22:14 -> 2024-03-06 14:21:01 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0724 | Aleatorio | 2014-04-20 06:01:44 -> 2042-06-18 07:43:03 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0725 | Aleatorio | 2073-07-22 09:09:14 -> 2047-05-30 01:24:33 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0726 | Aleatorio | 2038-09-11 13:19:56 -> 1953-11-20 08:51:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0727 | Aleatorio | 1950-07-29 13:26:38 -> 1965-02-23 18:48:53 | Esperado: [] | JS: OK según resumen de ejecución
+0728 | Aleatorio | 2052-12-03 21:58:08 -> 1974-05-23 06:30:39 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0729 | Aleatorio | 1999-04-22 17:02:26 -> 1987-03-25 04:03:37 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0730 | Aleatorio | 2072-11-27 17:15:16 -> 1975-01-15 07:43:47 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0731 | Aleatorio | 2071-12-31 22:51:34 -> 1969-01-27 13:55:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0732 | Aleatorio | 2052-08-15 05:05:28 -> 1995-05-10 23:51:51 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0733 | Aleatorio | 2034-01-10 16:15:06 -> 1947-02-01 09:26:57 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0734 | Aleatorio | 1983-08-17 17:45:48 -> 2001-10-06 02:21:47 | Esperado: [433494437, 701408733] | JS: OK según resumen de ejecución
+0735 | Aleatorio | 2072-12-10 06:25:34 -> 2001-01-28 18:19:17 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0736 | Aleatorio | 2025-01-09 20:04:16 -> 1973-08-25 19:46:39 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0737 | Aleatorio | 2026-10-16 21:45:22 -> 1956-04-21 08:24:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0738 | Aleatorio | 1976-12-26 15:23:32 -> 1961-12-05 22:16:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141] | JS: OK según resumen de ejecución
+0739 | Aleatorio | 2056-01-08 15:44:06 -> 2015-12-27 21:23:57 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0740 | Aleatorio | 2030-11-09 19:50:00 -> 2071-03-03 10:36:23 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0741 | Aleatorio | 1981-08-14 14:31:54 -> 2046-10-21 07:42:41 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0742 | Aleatorio | 1999-06-18 07:45:32 -> 1942-02-11 00:37:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0743 | Aleatorio | 1954-02-06 23:05:18 -> 2037-04-17 03:29:57 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0744 | Aleatorio | 1981-05-10 01:23:28 -> 2067-06-09 01:34:39 | Esperado: [433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0745 | Aleatorio | 1980-02-15 06:25:06 -> 2064-02-10 00:03:05 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0746 | Aleatorio | 2002-11-17 15:56:52 -> 1958-03-10 14:27:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0747 | Aleatorio | 1950-07-25 14:30:46 -> 2040-06-08 15:45:01 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0748 | Aleatorio | 2026-08-21 06:35:36 -> 2053-02-15 05:25:11 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0749 | Aleatorio | 1942-07-17 10:17:14 -> 1963-03-16 01:57:21 | Esperado: [] | JS: OK según resumen de ejecución
+0750 | Aleatorio | 1979-10-13 12:58:20 -> 2006-08-20 07:18:51 | Esperado: [433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0751 | Aleatorio | 2057-06-09 03:43:58 -> 2048-10-16 03:02:29 | Esperado: [] | JS: OK según resumen de ejecución
+0752 | Aleatorio | 2033-11-24 16:35:44 -> 2043-04-18 06:37:51 | Esperado: [] | JS: OK según resumen de ejecución
+0753 | Aleatorio | 2043-09-28 02:21:06 -> 2044-11-03 13:57:29 | Esperado: [] | JS: OK según resumen de ejecución
+0754 | Aleatorio | 2041-04-23 07:15:32 -> 1988-03-29 06:44:51 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0755 | Aleatorio | 1940-03-26 18:52:22 -> 2033-12-18 22:41:17 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0756 | Aleatorio | 2060-11-01 22:39:04 -> 2007-06-02 14:33:43 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0757 | Aleatorio | 2014-11-28 08:29:46 -> 2043-07-12 19:08:01 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0758 | Aleatorio | 1993-03-19 15:16:12 -> 2048-08-17 22:40:43 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0759 | Aleatorio | 1942-02-23 11:11:10 -> 2028-10-12 14:12:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0760 | Aleatorio | 2055-01-03 21:05:52 -> 2044-01-15 00:22:39 | Esperado: [] | JS: OK según resumen de ejecución
+0761 | Aleatorio | 2052-12-04 12:02:42 -> 2061-05-02 18:24:25 | Esperado: [] | JS: OK según resumen de ejecución
+0762 | Aleatorio | 2043-03-19 00:55:00 -> 1974-07-27 17:50:43 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0763 | Aleatorio | 2041-03-29 10:30:14 -> 2044-08-09 12:48:29 | Esperado: [] | JS: OK según resumen de ejecución
+0764 | Aleatorio | 2004-01-06 14:46:48 -> 2019-07-05 21:32:07 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0765 | Aleatorio | 2071-01-08 07:39:54 -> 1945-02-02 12:50:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0766 | Aleatorio | 2053-10-03 18:48:44 -> 1959-10-24 12:22:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0767 | Aleatorio | 2007-01-08 10:42:38 -> 2065-03-27 03:28:37 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0768 | Aleatorio | 1992-02-16 19:01:20 -> 2031-11-09 22:29:51 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0769 | Aleatorio | 2012-09-10 18:49:22 -> 1965-01-05 20:49:45 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0770 | Aleatorio | 2062-04-04 18:47:16 -> 2018-06-03 01:01:55 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0771 | Aleatorio | 1939-10-12 02:25:10 -> 1981-03-27 09:17:33 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0772 | Aleatorio | 2027-03-27 17:40:56 -> 2066-07-17 02:01:11 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0773 | Aleatorio | 2004-01-17 20:33:30 -> 2072-10-26 00:41:21 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0774 | Aleatorio | 2027-03-20 06:36:12 -> 1951-01-05 13:47:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0775 | Aleatorio | 1967-10-28 22:36:30 -> 2009-02-22 07:44:53 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0776 | Aleatorio | 2046-06-05 08:41:52 -> 2069-01-08 05:15:27 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0777 | Aleatorio | 2072-04-05 18:37:54 -> 2052-12-14 04:47:53 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0778 | Aleatorio | 2025-03-11 19:05:40 -> 2000-01-04 14:09:23 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0779 | Aleatorio | 2055-04-21 02:30:46 -> 1962-04-30 05:29:33 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0780 | Aleatorio | 1964-02-08 12:39:20 -> 2025-11-02 17:16:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0781 | Aleatorio | 1974-09-12 22:55:38 -> 2022-08-14 11:15:13 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0782 | Aleatorio | 1945-12-05 12:27:24 -> 2016-04-14 11:38:03 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0783 | Aleatorio | 2056-09-04 20:14:54 -> 1959-05-20 10:25:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0784 | Aleatorio | 2034-10-31 09:19:28 -> 2054-03-10 21:58:23 | Esperado: [] | JS: OK según resumen de ejecución
+0785 | Aleatorio | 1955-02-20 01:56:34 -> 2055-08-17 22:54:01 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0786 | Aleatorio | 2046-07-24 16:22:44 -> 1995-05-01 20:27:15 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0787 | Aleatorio | 2017-12-01 22:09:42 -> 1984-03-18 18:09:17 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0788 | Aleatorio | 2033-10-20 18:58:16 -> 1955-08-15 08:29:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0789 | Aleatorio | 1977-06-04 13:52:58 -> 2018-12-05 05:27:45 | Esperado: [267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0790 | Aleatorio | 2051-04-22 12:01:00 -> 1941-06-01 07:13:47 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0791 | Aleatorio | 2043-11-04 12:33:18 -> 2067-01-19 01:04:21 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0792 | Aleatorio | 1976-12-16 01:52:48 -> 2003-02-11 09:21:19 | Esperado: [267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0793 | Aleatorio | 2022-05-25 13:18:26 -> 2030-01-27 20:12:09 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0794 | Aleatorio | 2062-12-11 01:06:44 -> 2012-06-17 17:00:35 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0795 | Aleatorio | 2003-11-11 04:43:34 -> 1997-08-19 16:03:41 | Esperado: [] | JS: OK según resumen de ejecución
+0796 | Aleatorio | 2067-01-05 18:04:08 -> 1967-05-26 03:44:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0797 | Aleatorio | 1950-12-24 06:09:14 -> 2038-07-27 23:55:13 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0798 | Aleatorio | 2019-10-03 14:57:16 -> 1992-12-03 00:22:19 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0799 | Aleatorio | 2028-10-16 18:37:18 -> 2067-08-23 22:13:57 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0800 | Aleatorio | 2001-07-16 05:40:16 -> 2057-02-22 04:54:55 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0801 | Aleatorio | 2022-04-09 04:54:10 -> 2028-02-24 07:28:41 | Esperado: [] | JS: OK según resumen de ejecución
+0802 | Aleatorio | 2011-08-01 05:11:16 -> 2000-01-25 08:09:39 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0803 | Aleatorio | 2029-06-20 16:58:46 -> 1984-04-19 16:40:13 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0804 | Aleatorio | 1956-10-02 07:59:36 -> 1962-04-16 06:22:31 | Esperado: [] | JS: OK según resumen de ejecución
+0805 | Aleatorio | 2025-02-08 22:48:58 -> 2023-06-03 02:01:21 | Esperado: [] | JS: OK según resumen de ejecución
+0806 | Aleatorio | 1957-11-30 01:17:16 -> 1973-11-13 13:23:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155] | JS: OK según resumen de ejecución
+0807 | Aleatorio | 2006-05-29 08:05:02 -> 2038-02-07 10:21:41 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0808 | Aleatorio | 1980-08-28 21:56:32 -> 1947-05-05 22:29:03 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0809 | Aleatorio | 2017-04-26 09:37:06 -> 2036-12-22 07:22:33 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0810 | Aleatorio | 2009-01-05 23:24:52 -> 1992-01-03 09:22:27 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0811 | Aleatorio | 2061-10-10 23:21:58 -> 2033-06-12 14:45:17 | Esperado: [] | JS: OK según resumen de ejecución
+0812 | Aleatorio | 1973-02-08 03:21:28 -> 2047-10-27 11:55:35 | Esperado: [102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0813 | Aleatorio | 1950-08-20 07:11:38 -> 1956-12-11 10:35:45 | Esperado: [] | JS: OK según resumen de ejecución
+0814 | Aleatorio | 2036-11-17 08:59:24 -> 2048-12-18 07:23:07 | Esperado: [] | JS: OK según resumen de ejecución
+0815 | Aleatorio | 1977-07-17 11:22:38 -> 2065-01-26 17:05:09 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0816 | Aleatorio | 1980-08-01 16:18:40 -> 1955-09-04 22:54:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0817 | Aleatorio | 1950-08-13 09:25:38 -> 2055-07-06 07:03:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0818 | Aleatorio | 1985-04-24 05:07:32 -> 1979-09-29 14:10:43 | Esperado: [433494437] | JS: OK según resumen de ejecución
+0819 | Aleatorio | 1992-12-26 13:47:18 -> 2010-02-02 11:37:49 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0820 | Aleatorio | 1989-02-25 07:32:24 -> 2002-01-13 03:34:31 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0821 | Aleatorio | 2026-08-18 19:56:42 -> 1940-10-10 16:32:17 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0822 | Aleatorio | 1990-05-06 23:07:40 -> 2072-07-29 15:16:59 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0823 | Aleatorio | 2059-08-14 13:59:42 -> 2049-04-02 04:53:41 | Esperado: [] | JS: OK según resumen de ejecución
+0824 | Aleatorio | 2032-02-04 12:50:56 -> 1970-11-02 10:11:27 | Esperado: [39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0825 | Aleatorio | 2028-07-13 10:35:14 -> 2034-12-30 00:22:49 | Esperado: [] | JS: OK según resumen de ejecución
+0826 | Aleatorio | 1998-10-17 22:08:36 -> 2056-12-12 22:02:27 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0827 | Aleatorio | 2023-04-04 06:48:22 -> 2039-11-18 11:12:29 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0828 | Aleatorio | 2067-11-27 01:35:20 -> 1962-06-30 05:55:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0829 | Aleatorio | 1986-02-09 03:04:42 -> 1999-01-20 14:30:57 | Esperado: [701408733] | JS: OK según resumen de ejecución
+0830 | Aleatorio | 1973-09-23 01:42:36 -> 2005-07-13 14:38:51 | Esperado: [165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0831 | Aleatorio | 2052-10-18 16:51:42 -> 2054-02-27 04:43:17 | Esperado: [] | JS: OK según resumen de ejecución
+0832 | Aleatorio | 2036-11-29 02:37:52 -> 2041-02-20 06:42:39 | Esperado: [] | JS: OK según resumen de ejecución
+0833 | Aleatorio | 2014-09-18 19:04:18 -> 1955-07-06 12:30:33 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0834 | Aleatorio | 2006-05-19 02:51:32 -> 2019-09-16 16:21:23 | Esperado: [] | JS: OK según resumen de ejecución
+0835 | Aleatorio | 1954-09-04 01:04:06 -> 2041-04-06 18:45:01 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0836 | Aleatorio | 1960-06-06 01:21:44 -> 2026-06-29 14:59:51 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0837 | Aleatorio | 2059-04-18 07:30:34 -> 2018-11-21 21:08:01 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0838 | Aleatorio | 2062-04-18 04:49:32 -> 2059-09-22 03:33:31 | Esperado: [] | JS: OK según resumen de ejecución
+0839 | Aleatorio | 1958-11-14 22:00:14 -> 1974-05-19 01:10:13 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155] | JS: OK según resumen de ejecución
+0840 | Aleatorio | 1946-05-03 09:13:52 -> 1974-09-24 07:17:03 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155] | JS: OK según resumen de ejecución
+0841 | Aleatorio | 2021-03-02 15:10:58 -> 2038-08-21 11:03:21 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0842 | Aleatorio | 2042-03-14 13:43:32 -> 2055-07-11 18:12:35 | Esperado: [] | JS: OK según resumen de ejecución
+0843 | Aleatorio | 1982-05-07 21:55:34 -> 2074-03-27 06:27:09 | Esperado: [433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0844 | Aleatorio | 1964-12-27 11:22:32 -> 1987-05-11 06:40:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0845 | Aleatorio | 1995-06-01 11:32:58 -> 1963-01-09 10:02:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0846 | Aleatorio | 2021-07-04 00:43:24 -> 2026-02-13 13:39:39 | Esperado: [] | JS: OK según resumen de ejecución
+0847 | Aleatorio | 1955-09-24 16:20:14 -> 2020-06-06 00:34:13 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0848 | Aleatorio | 1939-11-15 10:12:48 -> 2028-08-04 08:53:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0849 | Aleatorio | 1938-05-02 07:27:14 -> 2007-05-30 11:52:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0850 | Aleatorio | 1987-12-11 17:20:20 -> 2071-05-02 03:25:23 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0851 | Aleatorio | 1988-05-19 00:51:50 -> 2008-08-04 14:40:13 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0852 | Aleatorio | 2016-11-12 14:31:36 -> 2023-06-15 14:30:31 | Esperado: [] | JS: OK según resumen de ejecución
+0853 | Aleatorio | 1989-11-15 21:59:22 -> 1946-05-16 08:35:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0854 | Aleatorio | 2030-01-13 05:11:24 -> 1963-10-08 19:55:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0855 | Aleatorio | 1963-07-23 08:02:22 -> 1978-09-16 16:47:17 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0856 | Aleatorio | 2059-06-19 00:44:32 -> 1964-05-09 10:46:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0857 | Aleatorio | 1953-12-21 18:19:14 -> 1979-06-21 22:32:57 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0858 | Aleatorio | 2023-09-06 22:52:20 -> 1974-03-12 08:54:11 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0859 | Aleatorio | 2060-10-01 01:10:14 -> 2008-10-19 03:58:21 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0860 | Aleatorio | 2003-02-05 20:03:36 -> 2026-03-13 22:41:27 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0861 | Aleatorio | 1978-03-29 01:31:54 -> 2040-05-23 13:30:09 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0862 | Aleatorio | 2041-10-21 12:13:00 -> 2072-03-15 03:34:19 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0863 | Aleatorio | 2027-08-08 05:45:02 -> 1968-07-22 08:13:25 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0864 | Aleatorio | 1979-10-28 15:39:44 -> 2009-06-29 09:10:55 | Esperado: [433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0865 | Aleatorio | 1983-04-02 18:01:22 -> 1999-03-26 17:06:49 | Esperado: [433494437, 701408733] | JS: OK según resumen de ejecución
+0866 | Aleatorio | 1989-11-24 16:44:36 -> 1952-01-05 22:59:15 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0867 | Aleatorio | 2059-07-01 14:18:46 -> 2066-02-18 21:53:49 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0868 | Aleatorio | 1941-02-08 09:03:36 -> 2016-11-09 06:56:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0869 | Aleatorio | 2019-01-06 15:59:22 -> 1941-05-04 20:07:13 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0870 | Aleatorio | 1964-08-15 11:29:32 -> 2019-06-13 13:08:27 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0871 | Aleatorio | 2020-06-17 13:25:02 -> 1974-05-28 20:33:57 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0872 | Aleatorio | 2003-08-31 17:49:04 -> 2049-03-30 03:53:19 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0873 | Aleatorio | 2051-07-07 23:48:18 -> 1978-04-30 02:15:21 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0874 | Aleatorio | 1974-06-04 23:31:16 -> 2073-09-27 11:26:11 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0875 | Aleatorio | 1999-07-03 11:08:06 -> 1939-02-26 05:07:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0876 | Aleatorio | 2021-03-24 17:28:24 -> 2018-12-16 21:25:11 | Esperado: [] | JS: OK según resumen de ejecución
+0877 | Aleatorio | 1995-12-08 13:07:54 -> 1999-07-08 20:20:17 | Esperado: [] | JS: OK según resumen de ejecución
+0878 | Aleatorio | 1974-11-25 12:22:04 -> 2039-04-30 21:38:35 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0879 | Aleatorio | 2024-11-13 09:29:34 -> 2058-06-12 01:54:13 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0880 | Aleatorio | 2015-06-08 01:18:24 -> 2043-05-27 15:03:27 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0881 | Aleatorio | 1996-07-28 22:45:38 -> 2044-05-14 06:52:57 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0882 | Aleatorio | 1946-09-02 01:32:04 -> 2025-09-03 21:53:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0883 | Aleatorio | 2024-12-18 21:38:46 -> 2046-11-03 10:55:09 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0884 | Aleatorio | 1968-09-30 18:46:32 -> 2066-10-18 04:06:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0885 | Aleatorio | 2000-09-24 17:52:58 -> 2070-12-07 17:00:01 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0886 | Aleatorio | 2015-10-19 04:59:40 -> 1987-04-10 22:40:43 | Esperado: [701408733, 1134903170] | JS: OK según resumen de ejecución
+0887 | Aleatorio | 2035-12-19 13:46:54 -> 2028-11-13 23:57:09 | Esperado: [] | JS: OK según resumen de ejecución
+0888 | Aleatorio | 2068-03-27 04:23:12 -> 2034-11-01 08:37:35 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0889 | Aleatorio | 1987-08-02 05:30:10 -> 2073-02-06 08:52:41 | Esperado: [701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0890 | Aleatorio | 2072-05-06 10:50:12 -> 2072-09-04 10:35:31 | Esperado: [] | JS: OK según resumen de ejecución
+0891 | Aleatorio | 1975-08-05 03:23:34 -> 2048-01-25 02:38:21 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0892 | Aleatorio | 2039-02-18 04:17:28 -> 1941-09-25 01:18:15 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0893 | Aleatorio | 2035-06-06 07:10:02 -> 2002-03-01 19:57:21 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0894 | Aleatorio | 1975-11-06 01:49:00 -> 2029-04-28 12:11:39 | Esperado: [267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0895 | Aleatorio | 2071-11-21 05:41:50 -> 2060-11-03 20:34:45 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0896 | Aleatorio | 2018-01-28 05:05:04 -> 2021-11-18 07:14:39 | Esperado: [] | JS: OK según resumen de ejecución
+0897 | Aleatorio | 1955-02-15 20:04:02 -> 2037-03-02 20:41:13 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0898 | Aleatorio | 1939-05-31 17:24:04 -> 1977-11-14 03:58:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141] | JS: OK según resumen de ejecución
+0899 | Aleatorio | 2041-07-27 01:36:06 -> 2006-12-11 22:05:33 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0900 | Aleatorio | 1971-10-02 14:26:48 -> 1997-04-24 11:49:59 | Esperado: [63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0901 | Aleatorio | 1986-10-23 13:41:46 -> 1979-02-07 11:38:25 | Esperado: [433494437] | JS: OK según resumen de ejecución
+0902 | Aleatorio | 2003-09-07 13:32:12 -> 1970-02-19 01:31:55 | Esperado: [5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0903 | Aleatorio | 2012-02-23 21:34:38 -> 1956-06-11 13:36:53 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0904 | Aleatorio | 1974-09-05 23:37:52 -> 1966-11-12 15:40:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155] | JS: OK según resumen de ejecución
+0905 | Aleatorio | 1973-12-27 07:06:42 -> 1946-07-22 11:28:57 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155] | JS: OK según resumen de ejecución
+0906 | Aleatorio | 1961-08-05 16:51:16 -> 1963-11-05 21:26:43 | Esperado: [] | JS: OK según resumen de ejecución
+0907 | Aleatorio | 2057-07-20 04:36:38 -> 2061-02-03 02:47:25 | Esperado: [] | JS: OK según resumen de ejecución
+0908 | Aleatorio | 1985-02-14 03:05:28 -> 1942-11-11 22:13:11 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0909 | Aleatorio | 2009-03-19 09:10:02 -> 2059-02-12 17:49:53 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0910 | Aleatorio | 2006-03-08 10:15:08 -> 1941-12-27 23:11:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0911 | Aleatorio | 1980-05-29 13:53:02 -> 2037-11-01 08:19:17 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0912 | Aleatorio | 2071-11-01 00:32:32 -> 1940-09-11 00:40:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0913 | Aleatorio | 1965-06-13 10:45:38 -> 2061-04-02 10:16:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0914 | Aleatorio | 2059-12-03 04:47:16 -> 2040-09-03 16:19:47 | Esperado: [] | JS: OK según resumen de ejecución
+0915 | Aleatorio | 2021-07-15 01:32:22 -> 1953-10-11 08:41:49 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0916 | Aleatorio | 2002-10-31 01:41:28 -> 1940-10-20 07:51:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0917 | Aleatorio | 1954-08-09 06:10:02 -> 1975-05-30 23:20:49 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141] | JS: OK según resumen de ejecución
+0918 | Aleatorio | 1963-03-09 17:25:16 -> 2004-12-30 12:48:43 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0919 | Aleatorio | 2046-10-11 14:02:54 -> 1998-11-28 07:47:33 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0920 | Aleatorio | 1965-07-04 21:45:20 -> 1995-04-11 01:55:27 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0921 | Aleatorio | 1943-12-16 07:20:02 -> 2015-02-10 13:16:09 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0922 | Aleatorio | 1977-06-15 00:43:16 -> 2014-05-30 17:21:55 | Esperado: [267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0923 | Aleatorio | 2069-05-09 14:04:38 -> 2063-03-07 16:10:05 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0924 | Aleatorio | 1968-04-07 23:17:44 -> 2070-09-30 00:32:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0925 | Aleatorio | 2027-07-23 02:18:50 -> 2030-03-04 11:30:41 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0926 | Aleatorio | 1970-01-12 06:53:00 -> 2019-07-04 16:07:23 | Esperado: [1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0927 | Aleatorio | 2066-03-05 13:47:10 -> 2070-08-24 17:21:41 | Esperado: [] | JS: OK según resumen de ejecución
+0928 | Aleatorio | 1965-03-12 21:25:20 -> 2035-11-28 02:57:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0929 | Aleatorio | 1991-08-11 09:08:02 -> 1981-03-14 12:14:33 | Esperado: [433494437] | JS: OK según resumen de ejecución
+0930 | Aleatorio | 2002-04-26 19:28:52 -> 2039-12-30 07:56:51 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0931 | Aleatorio | 2040-11-03 12:51:18 -> 1981-11-07 11:24:29 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0932 | Aleatorio | 2023-04-05 08:01:44 -> 2065-10-24 00:53:59 | Esperado: [1836311903, 2971215073] | JS: OK según resumen de ejecución
+0933 | Aleatorio | 1943-02-20 21:12:58 -> 1946-03-28 02:33:21 | Esperado: [] | JS: OK según resumen de ejecución
+0934 | Aleatorio | 2007-11-22 14:56:28 -> 2062-11-26 13:44:43 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0935 | Aleatorio | 2061-02-14 16:17:50 -> 2008-11-17 17:28:21 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0936 | Aleatorio | 1987-08-22 05:09:36 -> 1965-11-26 07:03:11 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0937 | Aleatorio | 1960-06-09 11:17:22 -> 2067-11-10 10:51:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0938 | Aleatorio | 2057-07-15 12:55:32 -> 1949-04-07 11:11:15 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0939 | Aleatorio | 1998-09-22 23:07:02 -> 1954-04-07 07:49:17 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0940 | Aleatorio | 2006-03-13 00:13:44 -> 2001-08-18 08:11:35 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0941 | Aleatorio | 1990-03-12 04:01:46 -> 2032-06-09 10:01:37 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0942 | Aleatorio | 1986-04-19 09:22:52 -> 2029-10-29 19:11:23 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0943 | Aleatorio | 2060-02-16 13:34:54 -> 1987-06-11 03:08:53 | Esperado: [701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0944 | Aleatorio | 2007-08-30 08:29:20 -> 1967-04-14 23:33:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0945 | Aleatorio | 1991-04-17 01:25:38 -> 1986-12-16 05:53:13 | Esperado: [] | JS: OK según resumen de ejecución
+0946 | Aleatorio | 2015-10-05 13:54:28 -> 1939-12-17 23:40:19 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0947 | Aleatorio | 2067-01-03 06:02:14 -> 2000-09-03 01:21:17 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0948 | Aleatorio | 2038-12-19 17:21:12 -> 2032-08-22 04:44:55 | Esperado: [] | JS: OK según resumen de ejecución
+0949 | Aleatorio | 2053-02-10 11:56:42 -> 2035-04-10 07:11:13 | Esperado: [] | JS: OK según resumen de ejecución
+0950 | Aleatorio | 2057-11-15 09:26:20 -> 2048-12-20 23:40:27 | Esperado: [] | JS: OK según resumen de ejecución
+0951 | Aleatorio | 2072-02-24 18:13:34 -> 1994-03-22 00:16:21 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0952 | Aleatorio | 1964-08-07 05:22:56 -> 1964-11-22 15:25:03 | Esperado: [] | JS: OK según resumen de ejecución
+0953 | Aleatorio | 1943-11-27 13:34:26 -> 1947-01-19 02:39:21 | Esperado: [] | JS: OK según resumen de ejecución
+0954 | Aleatorio | 2013-12-29 16:14:28 -> 2039-10-30 10:58:59 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0955 | Aleatorio | 1997-02-18 15:05:26 -> 1993-09-01 19:08:13 | Esperado: [] | JS: OK según resumen de ejecución
+0956 | Aleatorio | 2025-02-02 11:07:04 -> 1992-04-24 05:57:43 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0957 | Aleatorio | 1994-08-18 13:23:22 -> 2032-01-16 14:28:49 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0958 | Aleatorio | 1980-05-14 16:27:56 -> 1947-03-10 15:38:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0959 | Aleatorio | 2061-02-05 23:11:26 -> 2043-10-28 00:42:13 | Esperado: [] | JS: OK según resumen de ejecución
+0960 | Aleatorio | 1940-12-07 21:45:36 -> 2043-03-13 12:00:31 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0961 | Aleatorio | 2051-11-25 00:17:54 -> 2049-06-07 07:21:13 | Esperado: [] | JS: OK según resumen de ejecución
+0962 | Aleatorio | 1951-09-27 07:50:12 -> 1979-01-11 18:37:55 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0963 | Aleatorio | 1959-02-05 02:40:06 -> 2006-12-08 13:03:41 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0964 | Aleatorio | 1964-06-11 11:27:36 -> 1946-01-14 11:35:03 | Esperado: [] | JS: OK según resumen de ejecución
+0965 | Aleatorio | 2038-08-04 07:13:30 -> 1963-01-10 02:17:21 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0966 | Aleatorio | 1975-10-14 15:46:36 -> 1938-07-01 10:31:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141] | JS: OK según resumen de ejecución
+0967 | Aleatorio | 2056-05-30 16:03:58 -> 1981-12-03 21:58:13 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0968 | Aleatorio | 2068-09-21 20:02:24 -> 2046-06-28 15:06:23 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+0969 | Aleatorio | 1944-07-18 11:12:02 -> 1956-05-26 08:14:49 | Esperado: [] | JS: OK según resumen de ejecución
+0970 | Aleatorio | 1941-10-22 01:08:20 -> 2015-03-31 16:17:23 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0971 | Aleatorio | 1971-06-29 17:58:46 -> 1983-07-05 09:00:45 | Esperado: [63245986, 102334155, 165580141, 267914296] | JS: OK según resumen de ejecución
+0972 | Aleatorio | 1995-10-18 17:33:44 -> 2063-07-18 20:39:19 | Esperado: [1134903170, 1836311903] | JS: OK según resumen de ejecución
+0973 | Aleatorio | 2063-12-10 22:10:50 -> 1980-03-22 00:30:57 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0974 | Aleatorio | 1956-04-24 20:50:52 -> 1952-02-04 15:47:39 | Esperado: [] | JS: OK según resumen de ejecución
+0975 | Aleatorio | 1991-06-05 04:23:26 -> 1970-02-17 07:19:33 | Esperado: [5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0976 | Aleatorio | 2027-09-25 04:16:32 -> 1995-09-17 15:42:55 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+0977 | Aleatorio | 1982-04-05 01:24:34 -> 2056-08-07 04:05:29 | Esperado: [433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0978 | Aleatorio | 1944-07-28 00:44:04 -> 1989-06-26 17:53:39 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437] | JS: OK según resumen de ejecución
+0979 | Aleatorio | 2012-02-14 05:18:30 -> 1948-06-03 17:58:37 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0980 | Aleatorio | 2031-01-14 13:27:36 -> 1946-11-26 20:33:11 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0981 | Aleatorio | 1987-07-06 00:03:06 -> 1979-07-08 01:20:17 | Esperado: [433494437] | JS: OK según resumen de ejecución
+0982 | Aleatorio | 1975-03-01 07:45:00 -> 2049-02-24 23:45:47 | Esperado: [165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0983 | Aleatorio | 1950-01-24 12:22:38 -> 2018-02-16 16:30:13 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0984 | Aleatorio | 2040-08-28 04:28:32 -> 1960-11-02 08:59:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903] | JS: OK según resumen de ejecución
+0985 | Aleatorio | 2006-03-03 21:07:46 -> 2044-06-28 05:35:21 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+0986 | Aleatorio | 1946-08-02 20:50:44 -> 2015-02-02 15:24:35 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0987 | Aleatorio | 1992-06-16 03:48:06 -> 1949-03-08 06:12:45 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733] | JS: OK según resumen de ejecución
+0988 | Aleatorio | 2069-11-29 16:00:24 -> 2000-01-12 01:06:31 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+0989 | Aleatorio | 2010-09-05 08:25:46 -> 1949-06-05 20:47:29 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170] | JS: OK según resumen de ejecución
+0990 | Inválido | 2023-02-29 00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0991 | Inválido | 1900-02-29 00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0992 | Inválido | 2100-02-29 00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0993 | Inválido | 2024-02-30 00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0994 | Inválido | 2026-01-01 24:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0995 | Inválido | 2026-00-01 00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0996 | Inválido | 2026-12-31 23:59:60 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0997 | Inválido | 2026-01-01T00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0998 | Inválido | 2026-01-01 00:00:00Z -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+0999 | Inválido | 2026-13-01 00:00:00 -> 2026-01-01 00:00:00 | Esperado: RECHAZAR | JS: OK según resumen de ejecución
+1000 | Adicional | 1992-03-01 00:00:00 -> 1992-03-31 23:59:59 | Esperado: [701408733] | JS: OK según resumen de ejecución
+1001 | Adicional | 2005-12-01 00:00:00 -> 2005-12-31 23:59:59 | Esperado: [1134903170] | JS: OK según resumen de ejecución
+1002 | Adicional | 2028-03-01 00:00:00 -> 2028-03-31 23:59:59 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+1003 | Adicional | 2064-02-01 00:00:00 -> 2064-02-29 23:59:59 | Esperado: [2971215073] | JS: OK según resumen de ejecución
+1004 | Adicional | 2122-05-01 00:00:00 -> 2122-05-31 23:59:59 | Esperado: [4807526976] | JS: OK según resumen de ejecución
+1005 | Adicional | 2005-01-01 00:00:00 -> 2064-12-31 23:59:59 | Esperado: [1134903170, 1836311903, 2971215073] | JS: OK según resumen de ejecución
+1006 | Adicional | 2027-01-01 00:00:00 -> 2028-12-31 23:59:59 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+1007 | Adicional | 2028-03-10 14:38:22 -> 2028-03-10 14:38:24 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+1008 | Adicional | 2028-03-10 14:38:23 -> 2028-03-10 14:38:23 | Esperado: [1836311903] | JS: OK según resumen de ejecución
+1009 | Adicional | 2028-03-10 14:38:24 -> 2028-03-10 14:38:24 | Esperado: [] | JS: OK según resumen de ejecución
+1010 | Adicional | 1970-01-01 00:00:00 -> 1970-01-31 23:59:59 | Esperado: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309] | JS: OK según resumen de ejecución
+
+COMPROBACIONES AUTOMÁTICAS ADICIONALES (fuera de los 1.010 casos):
+Mes actual: 2026-11-01 00:00:00 -> 2026-11-30 23:59:59 | [] | JS: OK
+Año actual: 2026-01-01 00:00:00 -> 2026-12-31 23:59:59 | [] | JS: OK
+No se realizaron escrituras en GitHub.

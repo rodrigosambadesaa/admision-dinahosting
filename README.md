@@ -27,6 +27,10 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 En ambas implementaciones, los valores sintéticos aceptan hasta **256 dígitos**; se conserva la precisión arbitraria para cálculos mayores que los enteros nativos, con un límite práctico de entrada para evitar denegación de servicio. El formulario HTML/CSS es solo una demostración sin backend: **no utilice credenciales reales** y no espere autenticación al enviarlo.
 
+## Resultados de la validación externa
+
+Las implementaciones de Fibonacci en PHP y JavaScript superaron **1.010 casos cada una (2.020/2.020, sin fallos)**, además de las comprobaciones del mes y del año actuales. Consulta el [informe de resultados y los registros individuales completos](docs/resultados-pruebas/README.md), con la revisión evaluada, el método y el alcance de las pruebas.
+
 ## Seguridad
 
 Se han aplicado medidas de hardening inspiradas en OWASP Top 10 en las superficies entregadas:
