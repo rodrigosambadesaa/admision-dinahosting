@@ -2,6 +2,8 @@
 
 Versión en Markdown del documento original [Prueba Tca_PHP.pdf](Prueba%20Tca_PHP.pdf), junto con las imágenes renderizadas del PDF.
 
+> **Nota sobre la rama `angular`:** esta rama conserva toda la prueba técnica pero implementa el **Ejercicio 1 (originalmente PHP)** en **Angular + TypeScript** (`src/app/core/fibonacci/`, `src/app/pages/angular-fibonacci/` y `src/cli/fibonacci.ts`). La implementación original en PHP se mantiene intacta en la rama `master`.
+
 ---
 
 ## Responde con tus propias palabras
@@ -108,7 +110,7 @@ public function indexAction(Application $app, Request $request)
 
 ## Pruebas técnicas
 
-### 1) PHP ([ver solución](PHP/))
+### 1) PHP — traducido a Angular en esta rama ([ver dominio](src/app/core/fibonacci/) · [ver vista Angular](src/app/pages/angular-fibonacci/))
 
 Implementa en php empleando clases, herencia e interfaces atendiendo a los principios SOLID una solución que proporcione aquellos números pertenecientes a una sucesión de Fibonacci que:
 

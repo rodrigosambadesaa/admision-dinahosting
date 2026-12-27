@@ -1,4 +1,4 @@
-"""Dependency-free checks for assets, forms and security policy."""
+"""Dependency-free checks for assets, forms, Compose hardening and security policy."""
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -28,7 +28,7 @@ class DocumentParser(HTMLParser):
 
 class StaticSiteTests(unittest.TestCase):
     def test_local_resources_exist(self):
-        for path in [ROOT / "index.html", *ROOT.glob("*/*.html")]:
+        for path in [ROOT / "JAVASCRIPT/index.html", ROOT / "CSS/index.html", ROOT / "src/index.html"]:
             with self.subTest(path=path):
                 parser = DocumentParser()
                 parser.feed(path.read_text(encoding="utf-8"))
@@ -55,6 +55,16 @@ class StaticSiteTests(unittest.TestCase):
                 self.assertIn("add_header " + header, config)
         self.assertIn("form-action 'self'", config)
         self.assertNotIn("form-action 'self' https://", config)
+        self.assertIn("autoindex off", config)
+        self.assertIn("limit_except GET", config)
+
+    def test_cli_compose_hardening(self):
+        compose = (ROOT / "compose.yaml").read_text(encoding="utf-8").split("\n  web:", 1)[0]
+        for config in ("network_mode: none", "read_only: true",
+                       "cap_drop:", "- ALL", "no-new-privileges:true",
+                       "pids_limit: 64"):
+            with self.subTest(config=config):
+                self.assertIn(config, compose)
 
 
 if __name__ == "__main__":

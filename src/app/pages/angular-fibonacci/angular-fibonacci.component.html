@@ -1,0 +1,117 @@
+<section class="hero">
+  <p class="eyebrow">Ejercicio 1 · Traducido de PHP a Angular</p>
+  <h1>Fibonacci en rangos UTC con Angular + SOLID</h1>
+  <p class="lead">
+    Implementación en TypeScript y Angular usando clases, herencia
+    (<code>AbstractUtcRangeProvider</code>), interfaces (<code>RangeProviderInterface</code>,
+    <code>SequenceGeneratorInterface</code>), inyección de dependencias y un
+    <code>BigInteger</code> propio sin depender de <code>BigInt</code> nativo.
+  </p>
+  <p class="lead">
+    Acepta fechas UTC exactas en formato <code>Y-m-d H:i:s</code> y timestamps sintéticos extremos
+    <code>ts:&lt;bigint&gt;</code> de hasta 256 dígitos, normalizando automáticamente rangos invertidos.
+  </p>
+</section>
+
+<section class="panel">
+  <div class="presets" aria-label="Ejemplos rápidos">
+    @for (preset of presets; track preset.label) {
+      <button type="button" class="preset-btn" (click)="applyPreset(preset)">
+        {{ preset.label }}
+      </button>
+    }
+  </div>
+
+  <form [formGroup]="form" (ngSubmit)="calculate()" novalidate autocomplete="off">
+    <div class="fields">
+      <div class="field">
+        <label for="angular_start_date">Fecha o timestamp de inicio (UTC)</label>
+        <input
+          id="angular_start_date"
+          type="text"
+          formControlName="startDate"
+          maxlength="260"
+          placeholder="2026-06-01 00:00:00 o ts:12345678901234567890"
+          spellcheck="false"
+          autocapitalize="off"
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="field">
+        <label for="angular_end_date">Fecha o timestamp de fin (UTC)</label>
+        <input
+          id="angular_end_date"
+          type="text"
+          formControlName="endDate"
+          maxlength="260"
+          placeholder="2026-06-30 23:59:59 o ts:12345678901234567999"
+          spellcheck="false"
+          autocapitalize="off"
+          autocomplete="off"
+        >
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="submit" class="primary-btn">Calcular</button>
+      <button type="button" class="secondary-btn" (click)="toggleJson()">
+        {{ showJson() ? 'Ocultar JSON CLI' : 'Ver salida JSON (contrato CLI)' }}
+      </button>
+    </div>
+
+    @if (errorMessage()) {
+      <p class="error-message" role="alert">{{ errorMessage() }}</p>
+    }
+  </form>
+</section>
+
+@if (result(); as data) {
+  @if (showJson()) {
+    <section class="panel json-panel">
+      <h2>Salida JSON equivalente al CLI</h2>
+      <pre><code>{{ formattedJson() }}</code></pre>
+    </section>
+  }
+
+  <section class="results" aria-live="polite">
+    @for (group of data.groups; track group.key) {
+      <article class="result-card">
+        <div class="card-head">
+          <h2>{{ group.label }}</h2>
+          <span class="pill">{{ group.key }}</span>
+        </div>
+
+        <p><strong>Inicio:</strong> {{ group.range.start }} (<code>{{ group.range.start_timestamp }}</code>)</p>
+        <p><strong>Fin:</strong> {{ group.range.end }} (<code>{{ group.range.end_timestamp }}</code>)</p>
+        <p><strong>Timezone / modo:</strong> {{ group.range.timezone }}</p>
+
+        @if (group.fibonacci_timestamps.length > 0) {
+          <ul class="result-list">
+            @for (value of group.fibonacci_timestamps; track $index) {
+              <li><code>{{ value }}</code></li>
+            }
+          </ul>
+        } @else {
+          <p class="empty-state">No hay timestamps Fibonacci dentro de este rango.</p>
+        }
+      </article>
+    }
+  </section>
+}
+
+<section class="panel cli-panel">
+  <h2>Ejecución por línea de comandos (mismo motor TypeScript)</h2>
+  <p class="muted">
+    Al igual que el ejercicio PHP original en la rama <code>master</code>, puedes ejecutar exactamente
+    el mismo dominio SOLID por consola con o sin Docker:
+  </p>
+
+  <p><strong>Sin Docker:</strong></p>
+  <pre><code>npm run cli -- "2026-06-01 00:00:00" "2026-06-30 23:59:59"</code></pre>
+  <pre><code>npm run cli -- "ts:0" "ts:21"</code></pre>
+
+  <p><strong>Con Docker:</strong></p>
+  <pre><code>docker compose run --rm angular-cli "2026-06-01 00:00:00" "2026-06-30 23:59:59"</code></pre>
+  <pre><code>docker compose run --rm angular-cli "ts:123456789012345678901234567890" "ts:123456789012345678901234568500"</code></pre>
+</section>

@@ -1,0 +1,98 @@
+<article class="doc-card">
+  <p class="eyebrow">Documento trasladado a la rama Angular</p>
+  <h1>Prueba técnica Dinahosting</h1>
+  <p class="lead">
+    Transcripción completa del documento original
+    <a href="/Prueba%20Tca_PHP.pdf" target="_blank" rel="noopener noreferrer">Prueba Tca_PHP.pdf</a>.
+    En esta rama <code>angular</code>, el ejercicio 1 (originalmente PHP) está traducido a Angular + TypeScript.
+  </p>
+
+  <section class="section">
+    <h2>Responde con tus propias palabras</h2>
+    @for (item of qaItems; track item.question) {
+      <div class="qa-item">
+        <h3>{{ item.question }}</h3>
+        @if (item.answer) {
+          <p>{{ item.answer }}</p>
+        }
+        @if (item.bullets) {
+          <ul>
+            @for (bullet of item.bullets; track bullet.term) {
+              <li><strong>{{ bullet.term }}</strong>: {{ bullet.description }}</li>
+            }
+          </ul>
+        }
+      </div>
+    }
+  </section>
+
+  <section class="section">
+    <h2>¿Indica qué problemas identificas en el siguiente código?</h2>
+    <figure class="code-figure">
+      <img
+        src="/docs/images/codigo-index-action.png"
+        alt="Bloque de código PHP de la prueba técnica (indexAction)"
+        loading="lazy"
+      >
+    </figure>
+    <pre><code>{{ reviewCode }}</code></pre>
+    <ul class="issues-list">
+      @for (issue of codeIssues; track issue) {
+        <li>{{ issue }}</li>
+      }
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Pruebas técnicas</h2>
+
+    <div class="exercise-block">
+      <h3>1) Ejercicio 1 · Implementado en Angular en esta rama (<a routerLink="/angular">abrir solución</a>)</h3>
+      <p>
+        Enunciado original (PHP) adaptado a Angular + TypeScript con clases, herencia, interfaces y principios SOLID,
+        proporcionando los números de Fibonacci que se encuentren entre:
+      </p>
+      <ul>
+        <li>El timestamp del inicio y fin del mes actual (UTC).</li>
+        <li>El timestamp del inicio y fin del año actual (UTC).</li>
+        <li>El timestamp del inicio y fin entre dos fechas en formato <code>"Y-m-d H:i:s"</code> (UTC) o <code>ts:&lt;bigint&gt;</code>.</li>
+      </ul>
+      <p>Disponible tanto en interfaz web Angular como en CLI (<code>npm run cli</code> y <code>docker compose run --rm angular-cli</code>).</p>
+    </div>
+
+    <div class="exercise-block">
+      <h3>2) JavaScript Vanilla ES6+ (<a href="/JAVASCRIPT/index.html">abrir solución</a>)</h3>
+      <p>
+        Implementación en ECMAScript v6+ empleando clases y herencia atendiendo a los principios SOLID con Vanilla JS
+        y formulario web mostrando los tres casos en la misma vista. Entregado en <code>JAVASCRIPT/</code>.
+      </p>
+    </div>
+
+    <div class="exercise-block">
+      <h3>3) Formulario de login HTML5 + Bootstrap sin JS (<a href="/CSS/index.html">abrir solución</a>)</h3>
+      <p>
+        Formulario de login en HTML5 + Bootstrap + preprocesador SCSS sin JavaScript, con validadores nativos para
+        correo electrónico, contraseña (mínimo 8 caracteres, mayúscula, minúscula y sin caracteres especiales),
+        checkbox de recordar contraseña y botón de envío. Entregado en <code>CSS/</code>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Capturas del PDF original</h2>
+    <div class="pdf-pages">
+      <figure>
+        <figcaption>Página 1</figcaption>
+        <img src="/docs/images/prueba-pagina-1.png" alt="Prueba técnica - Página 1" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption>Página 2</figcaption>
+        <img src="/docs/images/prueba-pagina-2.png" alt="Prueba técnica - Página 2" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption>Página 3</figcaption>
+        <img src="/docs/images/prueba-pagina-3.png" alt="Prueba técnica - Página 3" loading="lazy">
+      </figure>
+    </div>
+  </section>
+</article>

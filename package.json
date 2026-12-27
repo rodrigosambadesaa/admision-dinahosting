@@ -1,0 +1,36 @@
+{
+  "name": "admision-dinahosting-angular",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prueba técnica Dinahosting traducida a Angular (Ejercicio 1 en Angular + Ejercicio 2 Vanilla JS + Ejercicio 3 HTML5/Bootstrap sin JS)",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --port 4200",
+    "build": "ng build --configuration production",
+    "build:cli": "tsc -p tsconfig.cli.json",
+    "build:all": "npm run build && npm run build:cli",
+    "cli": "npm run build:cli --silent && node dist/cli/cli/fibonacci.js",
+    "test:angular": "npm run build:cli --silent && node --test tests/angular-fibonacci.test.cjs",
+    "test:js": "node --test tests/javascript.test.cjs",
+    "test:static": "python -m unittest discover -s tests -p \"test_*.py\" -v",
+    "test": "npm run test:angular && npm run test:js && npm run test:static"
+  },
+  "dependencies": {
+    "@angular/common": "^19.2.0",
+    "@angular/compiler": "^19.2.0",
+    "@angular/core": "^19.2.0",
+    "@angular/forms": "^19.2.0",
+    "@angular/platform-browser": "^19.2.0",
+    "@angular/router": "^19.2.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^19.2.0",
+    "@angular/cli": "^19.2.0",
+    "@angular/compiler-cli": "^19.2.0",
+    "@types/node": "^20.17.0",
+    "typescript": "~5.7.2"
+  }
+}

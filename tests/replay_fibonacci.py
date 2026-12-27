@@ -2,7 +2,7 @@
 """Regresión de los 1.010 intervalos históricos con un oráculo independiente.
 
 No requiere paquetes externos. Los resultados históricos no se usan como
-resultado de ejecución: se recalculan y se ejecuta el código PHP/JS actual.
+resultado de ejecución: se recalculan y se ejecuta el código Angular/JS actual.
 """
 import argparse
 import calendar
@@ -91,7 +91,7 @@ def load_cases(path=FIXTURE):
                 raise ValueError(f"Fila histórica mal formada: {line[:100]}")
             continue
         case = Case(int(match["id"]), match["category"], match["start"], match["end"])
-        expected = oracle(case, "php")
+        expected = oracle(case, "angular")
         recorded = match["expected"]
         invalid = expected is None
         if invalid != (case.category == "Inválido"):
@@ -150,33 +150,31 @@ def record(case, expected, actual, ok):
     }
 
 
-def run_php(cases, binary):
-    records, automatic = [], []
-    for case in cases:
-        expected = oracle(case, "php")
-        process, before, after = command([binary, str(ROOT / "PHP/fibonacci.php"), case.start, case.end])
-        actual = {"exit_code": process.returncode, "stderr": process.stderr}
+def run_angular(cases, binary):
+    inputs = [{"id": c.id, "start": c.start, "end": c.end} for c in cases]
+    process, before, after = command(
+        [binary, str(ROOT / "tests/fibonacci_replay_angular.cjs")],
+        input_text=json.dumps(inputs), timeout=60,
+    )
+    if process.returncode != 0 or process.stderr.strip():
+        raise RuntimeError(f"Error en el adaptador Angular (código {process.returncode}): {process.stderr}")
+    payload = json.loads(process.stdout)
+    rows = payload["cases"]
+    if [row["id"] for row in rows] != [case.id for case in cases]:
+        raise ValueError("Angular no devolvió todos los casos en el orden esperado")
+    records = []
+    for case, row in zip(cases, rows):
+        expected = oracle(case, "angular")
         if expected is None:
-            actual["stdout"] = process.stdout
-            ok = (process.returncode == 1 and not process.stdout.strip()
-                  and process.stderr.startswith(("Invalid UTC date", "Invalid date")))
+            ok = (row.get("rejected") is True
+                  and row.get("error", "").startswith(("Invalid UTC date", "Invalid date")))
         else:
-            try:
-                payload = json.loads(process.stdout)
-                if not isinstance(payload, dict):
-                    raise ValueError("La salida JSON no es un objeto")
-            except ValueError:
-                payload = {}
-                actual["stdout"] = process.stdout
-            actual["payload"] = payload
-            ok = (process.returncode == 0 and not process.stderr.strip()
-                  and payload.get("custom_range") == expected)
-            for kind in ("current_month", "current_year"):
-                automatic.append({
-                    "id": case.id, "section": kind,
-                    **check_automatic(payload, kind, before, after, "php"),
-                })
-        records.append(record(case, expected, actual, ok))
+            ok = row.get("rejected") is False and row.get("actual") == expected
+        records.append(record(case, expected, row, ok))
+    automatic = [
+        {"section": kind, **check_automatic(payload, kind, before, after, "angular")}
+        for kind in ("current_month", "current_year")
+    ]
     return records, automatic
 
 
@@ -230,11 +228,12 @@ def summarize(engine, records, automatic):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--engine", choices=("all", "php", "javascript"), default="all")
+    parser.add_argument("--engine", choices=("all", "angular", "javascript"), default="all")
     parser.add_argument("--output", type=Path, help="Guardar JSON detallado en un archivo nuevo")
     args = parser.parse_args()
-    engines = ("php", "javascript") if args.engine == "all" else (args.engine,)
-    binaries = {"php": shutil.which("php"), "javascript": shutil.which("node")}
+    engines = ("angular", "javascript") if args.engine == "all" else (args.engine,)
+    node_bin = shutil.which("node")
+    binaries = {"angular": node_bin, "javascript": node_bin}
     missing = [engine for engine in engines if not binaries[engine]]
     if missing:
         parser.error("Ejecutable no disponible para: " + ", ".join(missing))
@@ -244,7 +243,7 @@ def main():
         cases = load_cases()
         results = {}
         for engine in engines:
-            runner = run_php if engine == "php" else run_javascript
+            runner = run_angular if engine == "angular" else run_javascript
             records, automatic = runner(cases, binaries[engine])
             results[engine] = summarize(engine, records, automatic)
         failed = any(r["passed"] != r["total"] or r["automatic_passed"] != r["automatic_total"]

@@ -1,6 +1,8 @@
-*
-!Dockerfile
-!PHP/
-!PHP/**
-!docker/
-!docker/php-hardening.ini
+.git
+.github
+.angular
+node_modules
+dist
+tests
+*.log
+.DS_Store

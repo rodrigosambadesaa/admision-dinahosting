@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist/cli",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "target": "ES2022",
+    "types": ["node"],
+    "isolatedModules": false,
+    "declaration": false
+  },
+  "include": [
+    "src/app/core/fibonacci/**/*.ts",
+    "src/cli/**/*.ts"
+  ],
+  "exclude": [
+    "src/app/core/fibonacci/services/fibonacci-engine.service.ts"
+  ]
+}
