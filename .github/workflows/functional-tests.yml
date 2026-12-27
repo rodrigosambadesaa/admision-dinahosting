@@ -63,12 +63,16 @@ jobs:
       - name: Start web container and verify routes and headers
         run: |
           docker compose up -d web
-          curl --retry 12 --retry-connrefused --retry-delay 1 --fail --silent --show-error http://localhost:8087/ >/dev/null
+          curl --retry 15 --retry-all-errors --retry-delay 1 --max-time 5 --fail --silent --show-error http://localhost:8087/ >/dev/null
           for path in /angular /prueba-tecnica /JAVASCRIPT/index.html /JAVASCRIPT/fibonacci.js /CSS/index.html /CSS/style.css /docs/images/codigo-index-action.png; do
             curl --fail --silent --show-error "http://localhost:8087$path" >/dev/null
           done
           curl --silent --show-error --head http://localhost:8087/ | grep -qi '^Content-Security-Policy:'
           curl --silent --show-error --head http://localhost:8087/ | grep -qi '^X-Content-Type-Options: nosniff'
+          test "$(curl -sS -o /dev/null -w '%{http_code}' http://localhost:8087/Dockerfile)" = 404
+      - name: Container logs on failure
+        if: failure()
+        run: docker compose logs web || true
       - name: Cleanup containers
         if: always()
         run: docker compose down --remove-orphans || true
